@@ -17,6 +17,8 @@ CITE_ANY = re.compile(r"\[\[src:")
 CITE = re.compile(r'\[\[src:([a-z0-9-]+)\|p(\d+)\|"(.+?)"\]\]')
 LINK = re.compile(r"\[\[((?:sources|topics|metrics|companies|disputes)/[a-z0-9-]+)\]\]")
 NUM = re.compile(r"(?<![A-Za-z])\d[\d,\.]*")
+# 中文數字＋單位（研究判斷用）：「五年」「兩倍」「三成」這類也算數字
+NUM_ZH = re.compile(r"[一二三四五六七八九十兩半百千萬億]+(?:到[一二三四五六七八九十兩半百千萬億]+)?(?:年|倍|成|座|台|顆|個月|小時|萬|億|瓦)")
 BANNED = ["凱基", "富邦", "元大", "國票", "野村", "Nomura", "JPM", "J.P. Morgan", "摩根", "Goldman", "高盛",
           "大摩", "小摩", "Morgan Stanley", "GFHK", "廣發", "高臨", "專家表示", "專家會議", "據了解",
           "業界人士", "消息人士", "目標價", "買進", "賣出", "加碼", "減碼"]
@@ -106,7 +108,7 @@ def main():
                     where = f"，原句其實在 p{hit[0]}" if hit else "，raw 裡找不到這句"
                     errors[2].append(f"{name}: {src_id} p{pg} 原句對不上{where}：「{quote[:60]}」")
             # 5. 研究判斷不准有數字
-            if sec == "研究判斷" and NUM.search(LINK.sub("", body)):
+            if sec == "研究判斷" and (NUM.search(LINK.sub("", body)) or NUM_ZH.search(body)):
                 errors[5].append(f"{name}: 研究判斷裡有數字：{body[:80]}")
             # 6. 私有資料痕跡
             for w in BANNED:

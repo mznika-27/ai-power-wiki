@@ -16,5 +16,5 @@ updated: 2026-11-27
 - 美國開發中的資料中心有一半蓋在既有的大型聚落，局部瓶頸風險更高 [[src:iea-energy-ai-2025|p15|"We find that 50% of data centres under development in the United States are in pre-existing large clusters, potentially raising risks of local bottlenecks."]]
 
 ## 研究判斷
-- 缺電的本質是時間差：資料中心一到兩年蓋好，電網和電廠要好幾年，所以短期最有價值的是能「省電、省電網容量」的設備。
+- 缺電的本質是時間差：資料中心蓋得快，電網和電廠蓋得慢，所以短期最有價值的是能「省電、省電網容量」的設備。
 - 變壓器、開關設備交期拉長，代表電力設備廠的訂單能見度會比 AI server 本身更長。
