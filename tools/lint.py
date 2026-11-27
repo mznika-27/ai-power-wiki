@@ -35,8 +35,8 @@ def norm(s):
     s = s.replace("­", "").replace("ﬁ", "fi").replace("ﬂ", "fl")
     s = re.sub(r"[‘’]", "'", s)
     s = re.sub(r"[“”]", '"', s)
-    s = re.sub(r"-\s*\n\s*", "", s)
-    return re.sub(r"\s+", "", s).lower()
+    s = re.sub(r"\s+", "", s)
+    return re.sub(r"[-‐‑–—]", "", s).lower()  # PDF 斷行會把連字號拆開，比對時一律忽略
 
 
 def nums_in(text):
