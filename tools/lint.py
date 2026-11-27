@@ -27,6 +27,9 @@ WORDS = {"one": "1", "two": "2", "three": "3", "four": "4", "five": "5", "six": 
 BANNED = ["凱基", "富邦", "元大", "國票", "野村", "Nomura", "JPM", "J.P. Morgan", "摩根", "Goldman", "高盛",
           "大摩", "小摩", "Morgan Stanley", "GFHK", "廣發", "高臨", "專家表示", "專家會議", "據了解",
           "業界人士", "消息人士", "目標價", "買進", "賣出", "加碼", "減碼"]
+# AI 腔句型（我的寫作習慣不接受）：先否定再改口、分裂句、格言式收尾、粗體標語
+AI_PATTERNS = [r"不是[^，。；]{0,20}[，,]\s*而是", r"並非", r"而非", r"不只是", r"換句話說", r"的本質是", r"值得注意的是",
+               r"關鍵在於", r"說到底", r"\*\*"]
 FACT_SECTIONS = ("重點", "這份在講什麼", "機制", "最新值", "時間序", "角色", "各家說法", "相關數字", "可信度與口徑")
 NO_CHECK_SECTIONS = ("研究判斷", "出處", "被哪些頁引用")
 
@@ -143,6 +146,9 @@ def main():
             for w in BANNED:
                 if re.search(rf"(?<![A-Za-z]){re.escape(w)}(?![A-Za-z])", body):
                     errors[6].append(f"{name}: 出現禁用字「{w}」：{body[:60]}")
+            for pat in AI_PATTERNS:
+                if sec != "出處" and re.search(pat, body):
+                    errors[6].append(f"{name}: AI 腔句型「{pat}」：{body[:60]}")
             # 4. 連結存在
             for target in LINK.findall(body):
                 if target not in pages:
@@ -190,7 +196,7 @@ def main():
 
     titles = {1: "每個事實都有出處註腳、格式正確", 2: "原句真的出現在 raw 原文該頁，句中數字在原句裡找得到",
               3: "數字頁最新值與其他頁一致", 4: "連結存在、index 和 log 有更新", 5: "研究判斷區塊沒有數字",
-              6: "沒有私有資料痕跡與禁用字", 7: "同指標不同數字：交給我決定"}
+              6: "沒有私有資料痕跡、禁用字與 AI 腔句型", 7: "同指標不同數字：交給我決定"}
     total = sum(len(v) for v in errors.values())
     out = [f"# lint 報告 {date.today().isoformat()}", "",
            f"頁數 {len(pages)}；原句比對 {ok}/{checked} 通過；問題 {total} 個", ""]
