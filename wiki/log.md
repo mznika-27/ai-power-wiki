@@ -46,3 +46,10 @@
 
 ## 2026-11-30 簡報忠實度審查退回 Wiki 一處
 - topics/solid-state-transformer：原寫「台達電的中頻變壓器達 10 kW/L」。審查 AI 追到 raw p10，發現那是 MFT 挑戰頁上 50 Hz 對 <100 kHz 的一般比較，不是台達電的產品規格，主詞寫錯。改成「台達電簡報的比較中…中頻變壓器可達 10 kW/L」。數字比對抓不到這種錯（數字都對），只有讀語意的審查抓得到。
+- 更正（2026-11-30）：上面批次 ingest 那筆寫「讓 11 處原本正確的引用失敗」不準。回查當時的 lint 輸出，改規則後第 2 項的問題由 2 個變成 11 個，新增的誤判是 9 個。
+
+## 2026-11-30 簡報第二輪審查退回 Wiki
+- topics/rack-power-delivery：原寫 Option A「把 power shelf 與 BBU 放到 compute rack 旁」，引用的原句只有 BBU 規格。補 raw p10「positioned adjacent to compute racks」與 p12「option without BBUs」兩個註腳，改寫成 BBU 為選配。
+- topics/dc-electricity-demand：論點句「成長主要來自 AI server 單機功率」「總量照樣翻倍」講太滿，「近半」漏了資料中心範圍和預估，三處改寫。
+- topics/liquid-cooling：「殘餘熱仍需氣冷」原句沒講，改成多數機房與氣冷並用。
+- companies/avc：「規模最大」原文是媒體用語，改成媒體稱龍頭。

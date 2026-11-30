@@ -1,6 +1,6 @@
 ---
 slide: 12
-title: 散熱：氣冷到頂，改 cold plate 液冷
+title: 散熱：高密度機櫃改 cold plate 液冷，氣冷轉為輔助
 layout: bullets
 kicker: 5｜散熱
 ---

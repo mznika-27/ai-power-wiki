@@ -13,7 +13,7 @@ C147｜AI 負載波動帶出儲能需求。GPU 負載常由 30% 以下跳到 100
 C148｜台達電以 CBU 儲能削減 AC PSU 輸入端的功率尖峰｜topics/rack-power-delivery｜^13
 C149｜NVIDIA 亦在機櫃內或旁以電解電容做 peak shaving 與 slew rate control｜topics/rack-power-delivery｜^14
 C150｜機櫃空間不足，電源移往側邊。典型 AI rack 四分之三空間被 AI server 占用，沒有空間再加 power shelf 與 BBU｜topics/rack-power-delivery｜^15
-C151｜NVIDIA Option A 的 Power Rack 即把 power shelf 與 BBU 放到 compute rack 旁，BBU 可支援 80 kW、60 秒｜topics/rack-power-delivery｜^16
+C151｜NVIDIA Option A 把 Power Rack 放在 compute rack 旁，BBU 為選配，配置時可支援 80 kW、60 秒｜topics/rack-power-delivery｜^24^25^16
 C152｜供電路徑為 remote power panel、power whip、power shelf、bus bar。power whip 由 remote power panel 供電給 power shelf，機櫃內以 bus bar 配電到各元件｜topics/rack-power-delivery｜^17
 C153｜低壓需要大電流。低電壓下支撐高密度機櫃需要更大電流，造成損耗、發熱與線材變粗，最終限制機櫃功率密度｜topics/rack-power-delivery｜^18
 C154｜BBU 由交流斷電訊號觸發。ORV3 HPR 與 HPR2 皆由 PSU shelf 送出 AC_LOSS 訊號給 BBU shelf 啟動備援｜topics/rack-power-delivery｜^19

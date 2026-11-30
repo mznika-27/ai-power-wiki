@@ -14,7 +14,7 @@ updated: 2026-11-30
 - 單櫃功率上升，shelf 功率跟著放大。DGX GB rack 共 8 個 power shelf 做 N+N 冗餘，每個 shelf 用 6 顆氣冷 5.5 kW PSU[^7]。台達電 ORV3 power shelf 輸出由 HPR 的 33 kW 提高到 HPR2 的 72 kW[^8]，NVIDIA 亦為 Vera Rubin 開發 AC 轉 54 VDC 的 110 kW power shelf[^9]。
 - 電流變大，連接方式跟著改。HPR2 shelf 輸入由 2x 30A 改為 2x 60A[^10]，輸出端由 bar clip 改為 bolted busbar[^11]。
 - AI 負載波動帶出儲能需求。GPU 負載常由 30% 以下跳到 100%，毫秒內峰值可達額定 150%[^12]。台達電以 CBU 儲能削減 AC PSU 輸入端的功率尖峰[^13]，NVIDIA 亦在機櫃內或旁以電解電容做 peak shaving 與 slew rate control[^14]。
-- 機櫃空間不足，電源移往側邊。典型 AI rack 四分之三空間被 AI server 占用，沒有空間再加 power shelf 與 BBU[^15]。NVIDIA Option A 的 Power Rack 即把 power shelf 與 BBU 放到 compute rack 旁，BBU 可支援 80 kW、60 秒[^16]，下一步改高壓直流詳 [[topics/hvdc-800v]]。
+- 機櫃空間不足，電源移往側邊。典型 AI rack 四分之三空間被 AI server 占用，沒有空間再加 power shelf 與 BBU[^15]。NVIDIA Option A 把 Power Rack 放在 compute rack 旁[^24]，BBU 為選配[^25]，配置時可支援 80 kW、60 秒[^16]，下一步改高壓直流詳 [[topics/hvdc-800v]]。
 
 ## 機制
 - 供電路徑為 remote power panel、power whip、power shelf、bus bar。power whip 由 remote power panel 供電給 power shelf，機櫃內以 bus bar 配電到各元件[^17]。
@@ -60,3 +60,5 @@ updated: 2026-11-30
 [^21]: delta-ocp-orv3-psu-shelf|p14|"Available Delta Prototype & MP Units"
 [^22]: delta-ocp-orv3-psu-shelf|p14|"ORV3 HPR 1OU 33kW Power Shelf ORV3 HPR 5500W PSU"
 [^23]: delta-ocp-orv3-psu-shelf|p14|"CBU Shelf  24kW pulse ORV3 HPR2 1OU 72kW Power Shelf"
+[^24]: nvidia-800vdc-wp|p10|"Option A introduces 800 VDC in the whitespace through localized conversion using dedicated Power Racks positioned adjacent to compute racks."
+[^25]: nvidia-800vdc-wp|p12|"there is also an option without BBUs and only a 3 RU power shelf height."

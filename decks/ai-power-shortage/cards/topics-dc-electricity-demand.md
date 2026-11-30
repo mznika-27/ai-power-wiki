@@ -7,10 +7,10 @@ C4｜IEA Base Case 為 2024–2030 年年增約 15%，2030 年約 945 TWh｜topi
 C5｜IEA 新版簡報的 central outlook 維持這條軌跡，理由是能源與科技供應鏈瓶頸｜topics/dc-electricity-demand｜^16
 C6｜美國依專案 pipeline 推估大幅上修。EPRI 估美國 2024 年用電 177–192 TWh，含加密貨幣挖礦｜topics/dc-electricity-demand｜^17^18
 C7｜2030 年三情境為 383–793 TWh，比 EPRI 2024 年版高約 60%｜topics/dc-electricity-demand｜^19
-C8｜成長主要來自 AI server 單機功率。8 顆加速器的 AI server 可破 10 kW，2 顆的不到 2 kW｜topics/dc-electricity-demand｜^3^12
+C8｜AI server 單機功率拉高用電。8 顆加速器的 AI server 可破 10 kW，2 顆的不到 2 kW｜topics/dc-electricity-demand｜^3^12
 C9｜accelerated server 用電年增 30%，conventional 為 9%｜topics/dc-electricity-demand｜^4
-C10｜前者貢獻全球用電增量近半｜topics/dc-electricity-demand｜^5
-C11｜效率在進步，總量照樣翻倍。全球平均 PUE 預估從 1.41 降到 1.29｜topics/dc-electricity-demand｜^6
+C10｜前者預估貢獻全球資料中心用電增量近半｜topics/dc-electricity-demand｜^5
+C11｜效率在進步，總量仍持續上升。全球平均 PUE 預估從 1.41 降到 1.29｜topics/dc-electricity-demand｜^6
 C12｜每單位 IT 用電的冷卻需求少約三成｜topics/dc-electricity-demand｜^7
 C13｜美國 2024 年容量加權 PUE 為 1.32｜topics/dc-electricity-demand｜^20
 C14｜需求集中在少數地區。美、中、歐 2024 年分占 45%、25%、15%｜topics/dc-electricity-demand｜^8

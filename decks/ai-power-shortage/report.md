@@ -49,9 +49,15 @@ flowchart LR
 - p11「台達電的中頻變壓器達 10 kW/L」：原文是簡報裡的一般比較，不是台達電的產品規格。這個錯在 Wiki 就有了，所以退回 Wiki 改，再重切那張卡。
 - p13 奇鋐「成長來自 Vera Rubin 與 ASIC server」：原文是董事長對下半年的展望，被我寫成已經發生的事。
 
-第二輪審查結果附在 review.md 最後。
+### 第二輪審查（另開一個新的 AI，只看檔案）
+- 第一輪 20 個問題：17 個已解決、3 個未解決；另抓到 7 個新問題，其中 2 個中等：
+  - p9 寫 NVIDIA 把 BBU 放進 Power Rack，原文其實說 BBU 是選配；
+  - p13 台達電那格把高壓直流整體的 2027 年出貨，接在 660kW Power Rack 後面，容易被讀成 Power Rack 放量。
+- 這輪有 5 處退回 Wiki：補 2 個 NVIDIA 原句註腳（Power Rack 在 compute rack 旁、BBU 可不配），改寫 4 個講太滿的論點句。卡片跟著改，Wiki lint 變成 455/455。
+- 改 p3、p4、p7、p9、p10、p11、p12、p13。p4 我想補「2024–2030 年」，drafts 關卡擋下來，因為那張卡裡沒有這個期間，最後沒加。
+- p3、p9、p13 已用完每頁 2 輪的上限，照停止條件不再改。沒有跑第三輪審查，剩下的輕微建議（例如奇鋐補年份）列在 review.md，沒有處理。
 
 ## 最後狀態
 - `python tools/deck_check.py all decks/ai-power-shortage`：coverage、cards（306 張）、drafts（14 頁）、render（14 頁）全過
-- Wiki lint：31 頁、453/453 句原句比對通過、0 個問題
+- Wiki lint：31 頁、455/455 句原句比對通過、0 個問題
 - 截圖：`shots/slide-01.png` 到 `slide-14.png`

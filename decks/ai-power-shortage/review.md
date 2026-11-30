@@ -48,3 +48,45 @@
 7. raw/delta-ocp-orv3-psu-shelf.txt p11、p16：p11 為 CBU "help to reduce input side power peaks"；p16 為 "Typical AI Rack … ¾ … No room for … Power Shelves / BBU"，並提出 Side Power Rack：確認 p9 第四點 OK。
 8. raw/nvidia-800vdc-wp.txt p10："dedicated Power Racks positioned adjacent to compute racks"：確認 p9 第五點意思正確（C151 註腳沒有引這句）。
 9. raw/technews-800vdc-ir-2026.txt 第 5、13 行、raw/tvbs-avc-2026.txt 第 10–11 行：確認台達電時程出自董事長鄭平，原句附「視客戶導入」但書；光寶科為「預計」；雙鴻成長動能那段的主詞是 Auras；奇鋐的成長是董事長對下半年的說法；"heavyweight" 是媒體用語。
+
+## 第二輪審查（2026-11-30）
+
+審查者說明：新開的 AI 執行，只看 repo 內檔案（改寫後的 drafts、cards、wiki 註腳、raw）。數字已由腳本比對，本輪只看意思。第一輪表格共 25 列（20 列「有問題」、5 列「OK」），以下逐列標狀態；結果為已解決 17、未解決 3、不再適用 5（原判 OK 的列）。
+
+| 第一輪問題 | 狀態 | 說明 |
+|---|---|---|
+| p2（原判 OK） | 不再適用 | 原判 OK；第一點已有「2024 年」，可選建議不影響意思 |
+| p3 列名「推估方法」 | 已解決 | 列名改為「主要依據」，IEA 欄「供應鏈瓶頸壓住近期展望」作為依據說得通（C54／^1 "as bottlenecks … constrain the near-term outlook"） |
+| p3 EPRI「依公開專案 pipeline 推估」 | 未解決 | 文字改為「專案 pipeline 與各階段完成率 {C55}」、「公開」已刪，意思正確（raw epri p12 Table 1 "Assumed completion rates vary by development stage"）；但 C55 的註腳 ^6 只有 p6 "should be treated as a pipeline indicator"，沒有涵蓋方法與完成率，wiki 註腳仍未補 |
+| p3 945 TWh 與 383–793 TWh 並列 | 未解決 | EPRI 格已補「含加密貨幣」；IEA 格仍只寫「約 945 TWh（Base Case）」，沒標出自 2025 年報告。同一列「2030 年」把 EPRI 新版數字和 IEA 舊報告數字並排，wiki disputes 頁自己也寫「945 TWh 仍是 2025 年報告的值，不能當成新版的預測」。建議改「約 945 TWh（2025 年報告 Base Case，新版未給新數字）」 |
+| p4 年增 30%／9% 漏口徑 | 已解決 | 已改「IEA Base Case 預估」；期間 2024–2030 仍未寫，屬輕微，可補 |
+| p4「全球用電增量近半」 | 已解決 | 已改「全球資料中心用電增量近半」，符合 ^5 "global data centre electricity consumption" |
+| p4 PUE 句「總量照樣翻倍」 | 已解決 | 改「總量仍持續上升 {C11}{C4}」，C4／^11 "more than double" 支持 |
+| p4 標題只寫單機功率 | 已解決 | 標題與第一點改「server 數量與單機瓦數」，對應 ^22 "stock and wattage of servers" |
+| p5（原判 OK） | 不再適用 | 本輪未改，原判 OK |
+| p6「61 個月」漏電源端口徑 | 已解決 | 第一點改「發電與儲能專案」，第二點補「此為電源端排隊，資料中心等大型負載另有排隊 {C96}」，標題也改成「新電源併網」 |
+| p6 輸電線四到八年漏「先進經濟體」 | 已解決 | 該點移到 p7，已寫「先進經濟體」、「過去三年倍增」 |
+| p7 20% 漏條件句 | 已解決 | 已補「電網風險不解決」；「could be at risk of delays」寫成「可能延遲」可接受。「全球」仍未寫，前三點都是美國 LBNL 數字，建議補「全球」 |
+| p8（原判 OK） | 不再適用 | 本輪未改，原判 OK |
+| p9「削掉」 | 已解決 | 改「削減」，對應 ^13 "help to reduce" |
+| p9 Power Rack 引用不足 | 未解決 | 句子改成「NVIDIA Option A 亦把 BBU 放到 compute rack 旁的 Power Rack {C151}」，仍只引 C151，註腳 ^16 只有 "BBUs support 80 kW for 60 seconds"，沒有 "adjacent to compute racks"；改寫後還多出一個意思問題，見新問題 1 |
+| p10 800V 用銅 60% 漏口徑 | 已解決 | 已補「台達電試算每 2.5 MW cell、同等線損下」；但改寫時刪了「兩線制」，見新問題 2 |
+| p11 MFT 10 kW/L 主詞 | 已解決 | 改成「中頻變壓器可達 10 kW/L，傳統 50 Hz 變壓器為 0.11 kW/L」，不再寫成台達電產品規格；wiki solid-state-transformer 第 13 行也已改為「台達電簡報的比較中」 |
+| p11 1.2 MW 案例缺比較基準 | 已解決 | 已補「相較變壓器加整流器」，對應 raw p14 "Transformer (AC/AC) + Power Converter (AC/DC)" |
+| p12「其餘 30% 仍靠氣冷」 | 已解決 | 改「其餘約 30% 來自記憶體、網卡與電源 {C211}」，另起一點「多數高密度環境液冷與氣冷並用 {C212}」 |
+| p13 台達電 2027 年擴大出貨漏但書 | 已解決 | 已補「預期…視客戶導入」並改引 C267；但格內主詞變了，見新問題 3 |
+| p13 光寶科「2027 年第一季後放量」 | 已解決 | 已補「預計」；原文是「逐步放量」，建議把「逐步」放回 |
+| p13 奇鋐成長來源寫成事實 | 已解決 | 改「董事長稱下半年動能來自 Vera Rubin 與 ASIC server」，符合 ^30。可補年份「2026 年下半年」 |
+| p13 奇鋐「營收規模最大」 | 已解決 | 改「媒體稱散熱族群龍頭」，符合 ^2 "the sector's heavyweight" |
+| p13 雙鴻格、CDU 規格列（原判 OK） | 不再適用 | 原判 OK，內容未變 |
+| p14（原判 OK） | 不再適用 | 原判 OK；p13 已補「視客戶導入」，p14 最後一點「放量節奏取決於客戶導入」現在有前文承接 |
+
+### 新問題
+
+1. **p9 第五點，過度推論（中）**：「NVIDIA Option A 亦把 BBU 放到 compute rack 旁的 Power Rack {C151}」。raw nvidia-800vdc-wp p12 原文 "The figure below shows the rack option with Battery Backup Units (BBUs) … but there is also an option without BBUs and only a 3 RU power shelf height"，BBU 是選配，寫成「把 BBU 放到」會被讀成必備。建議改「NVIDIA Option A 的 Power Rack 放在 compute rack 旁，可選配 BBU（80 kW、60 秒）」，並在 wiki rack-power-delivery 補 p10 註腳 "dedicated Power Racks positioned adjacent to compute racks"（p10 flow 第 1 步引的 C167／^9 也沒有 adjacent 這句，同一個註腳可共用）。
+2. **p10 第二點，漏口徑（輕）**：「800V 直流用銅比 480V AC 少 60%」刪掉了「兩線制」。raw delta-ocp-sst p7 同表的 "±400V DC, 3W 0.92 m3 (40%↓)" 也是 800V 級，只少 40%；p13 又提到台達電 ±400 V 產品，聽眾可能混用。建議放回「800V 直流兩線制」。
+3. **p13 台達電格，主詞錯置（中）**：「800 VDC 660kW Power Rack {C241}；預期 2027 年擴大出貨，視客戶導入 {C267}」。C241 出自 GTC 新聞稿的展出產品；C267／^5 講的是「±400 V 及 800 V 高壓直流電源產品」整體時程，沒有專指 660kW Power Rack。兩句接在一格，會被讀成 Power Rack 2027 年放量。建議改「800 VDC 660kW Power Rack {C241}；±400 V／800 V 高壓直流產品預期 2027 年擴大出貨，視客戶導入 {C267}」。
+4. **p12 標題，過度推論（輕）**：「氣冷到頂，改 cold plate 液冷」。C207／^3 只說氣冷機房 PUE 1.5–1.7、最多 30% 電力用在非運算，講的是耗電，不是散熱能力到上限；同頁第四點「多數高密度環境液冷與氣冷並用 {C212}」、C209／^5 "networking and storage devices are air cooled" 都顯示氣冷仍在用。建議改「散熱：高密度機櫃改 cold plate 液冷，氣冷轉為輔助」。
+5. **p11 第五點，漏主詞（輕）**：「下一代 SST 約 2029 年推出」。^9 是 NVIDIA 的預期，原文 "expected to be launched toward 2029"。建議改「NVIDIA 預期下一代 SST 2029 年前後推出」；同句「商用 SST 多為 15kV 級」可補「輸入」（^7 "15kV-class input systems"）。
+6. **p9 第四點，引用不足（輕，意思正確）**：「台達電因此提出 side power rack {C269}」。C269／^8 只有 "¾ of the Rack occupied by AI servers … No room for BBU"，沒有 Side Power Rack；raw delta-ocp-orv3-psu-shelf p16 有。建議 wiki companies/delta 補 p16 "Side Power Rack: PDU, BBU, CBU, Power Shelf" 註腳。
+7. **卡片標題殘留第一輪錯誤（輕，非投影片）**：投影片已改對，但卡片文字沒跟著改：C8「成長主要來自 AI server 單機功率」、C10「前者貢獻全球用電增量近半」、C11「效率在進步，總量照樣翻倍」、C211「殘餘熱仍需氣冷」、C297「台灣散熱族群中規模最大」。之後若從卡片重產投影片，這些錯會回來，建議一併改卡。

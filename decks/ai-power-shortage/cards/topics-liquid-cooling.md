@@ -6,7 +6,7 @@ C207｜氣冷機房的冷卻耗電偏高。氣冷機房 PUE 約 1.5–1.7，最�
 C208｜液冷可降低 PUE，直接省下營運成本｜topics/liquid-cooling｜^4
 C209｜旗艦機櫃已改 cold plate 液冷。DGX GB rack 的冷卻液經 manifold 在機櫃內上下流動，通過 CPU 與 GPU 上的 cold plate；網路與儲存等元件仍以風扇氣冷｜topics/liquid-cooling｜^5
 C210｜液冷系統亦配有漏液偵測｜topics/liquid-cooling｜^6
-C211｜Direct-to-chip 帶走大部分熱，殘餘熱仍需氣冷。DtC 液冷一般可帶走機櫃 70% 以上熱負載，其餘約 30% 來自記憶體、網卡與電源｜topics/liquid-cooling｜^7
+C211｜Direct-to-chip 帶走大部分熱，多數機房仍與氣冷並用。DtC 液冷一般可帶走機櫃 70% 以上熱負載，其餘約 30% 來自記憶體、網卡與電源｜topics/liquid-cooling｜^7
 C212｜故多數高密度環境為液冷與氣冷並用｜topics/liquid-cooling｜^8
 C213｜電源本身也開始液冷化。NVIDIA Gen 3 導入 100% 液冷 power shelf｜topics/liquid-cooling｜^9
 C214｜下一代 Power Rack 亦改 100% 液冷｜topics/liquid-cooling｜^10

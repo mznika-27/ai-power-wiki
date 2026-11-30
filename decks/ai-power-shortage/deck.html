@@ -49,13 +49,13 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 </tr>
 <tr>
 <td>2030 年</td>
-<td>約 945 TWh（Base Case）</td>
+<td>約 945 TWh（2025 年報告，新版未給新值）</td>
 <td>383–793 TWh（含加密貨幣）</td>
 </tr>
 <tr>
 <td>主要依據</td>
 <td>供應鏈瓶頸壓住近期展望</td>
-<td>專案 pipeline 與各階段完成率</td>
+<td>依公開宣布的專案 pipeline 推估</td>
 </tr>
 </tbody>
 </table>
@@ -114,7 +114,7 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 <li>2000–2020 年申請的容量只有 13% 商轉</li>
 <li>天然氣排隊容量 253 GW、年增 86%，solar、storage、wind 都在減少</li>
 <li>先進經濟體新建輸電線要四到八年，變壓器、電纜交期過去三年倍增</li>
-<li>IEA 估計電網風險不解決，約 20% 規劃中的資料中心專案可能延遲</li>
+<li>IEA 估計電網風險不解決，全球約 20% 規劃中的資料中心專案可能延遲</li>
 </ul></div><div class="src">資料：LBNL, Queued Up 2026 p.18；LBNL, Queued Up 2026 p.4；LBNL, Queued Up 2026 p.16；IEA, Energy and AI (2025) p.15</div><div class="no">7 / 14</div></section><section class="slide"><div class="kicker">4｜機櫃供電</div><h2 class="t">現行 AI 機櫃怎麼供電</h2><div class="body"><div class="flow"><div><b>Remote power panel</b>供電給 power whip</div><div><b>Power whip</b>480 VAC 送進機櫃</div><div><b>Power shelf</b>櫃內轉成 50V 級直流</div><div><b>Bus bar</b>配電到各元件</div></div><ul>
 <li>單櫃功率上升，shelf 跟著放大：台達電 ORV3 shelf 由 33 kW 提高到 72 kW</li>
 <li>低壓需要大電流，損耗、發熱與線材變粗，最後限制機櫃功率密度</li>
@@ -122,19 +122,19 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 <li>GPU 負載常由 30% 以下跳到 100%，毫秒內峰值可達額定 150%</li>
 <li>台達電以 CBU 儲能削減 PSU 輸入端的功率尖峰</li>
 <li>NVIDIA 在機櫃內或旁用電解電容做 peak shaving</li>
-<li>典型 AI rack 四分之三空間被 AI server 占用，台達電因此提出 side power rack</li>
-<li>NVIDIA Option A 亦把 BBU 放到 compute rack 旁的 Power Rack</li>
-</ul></div><div class="src">資料：Vertiv, AI colocation white paper p.4；台達電 OCP 簡報（ORv3） p.11；NVIDIA, 800 VDC white paper p.4；台達電 OCP 簡報（ORv3） p.16；NVIDIA, 800 VDC white paper p.12</div><div class="no">9 / 14</div></section><section class="slide"><div class="kicker">4｜機櫃供電</div><h2 class="t">下一步：800 VDC，用高電壓換低電流</h2><div class="body"><div class="flow"><div><b>Option A</b>compute rack 旁放 Power Rack</div><div><b>Option B</b>row 尾設 Power Center 集中整流</div><div><b>Option C</b>data hall 級直流 power block</div></div><ul>
-<li>800 VDC 相對 54 VDC 大幅降低電流，並減少轉換級數</li>
-<li>台達電試算每 2.5 MW cell、同等線損下，800V 直流用銅比 480V AC 少 60%</li>
+<li>典型 AI rack 四分之三空間被 AI server 占用，沒有空間再加 power shelf 與 BBU</li>
+<li>NVIDIA Option A 把 Power Rack 放在 compute rack 旁，BBU 為選配</li>
+</ul></div><div class="src">資料：Vertiv, AI colocation white paper p.4；台達電 OCP 簡報（ORv3） p.11；NVIDIA, 800 VDC white paper p.4；台達電 OCP 簡報（ORv3） p.16；NVIDIA, 800 VDC white paper p.10；NVIDIA, 800 VDC white paper p.12</div><div class="no">9 / 14</div></section><section class="slide"><div class="kicker">4｜機櫃供電</div><h2 class="t">下一步：800 VDC，用高電壓換低電流</h2><div class="body"><div class="flow"><div><b>Option A</b>compute rack 旁放 Power Rack</div><div><b>Option B</b>row 尾設 Power Center 集中整流</div><div><b>Option C</b>data hall 級直流 power block</div></div><ul>
+<li>800 VDC 相對 54 VDC 大幅降低電流、減少轉換級數</li>
+<li>台達電試算每 2.5 MW cell、同等線損下，800V 直流兩線制用銅比 480V AC 少 60%</li>
 <li>Power Rack 2026 年第三季量產，Option B 最快 2027 年第三季</li>
 </ul></div><div class="src">資料：NVIDIA, 800 VDC white paper p.10；NVIDIA, 800 VDC white paper p.14；NVIDIA, 800 VDC white paper p.18；NVIDIA, 800 VDC white paper p.7；台達電 OCP 簡報（SST） p.7；NVIDIA, 800 VDC white paper p.11；NVIDIA, 800 VDC white paper p.17</div><div class="no">10 / 14</div></section><section class="slide"><div class="kicker">4｜機櫃供電</div><h2 class="t">最上游：SST 用功率半導體取代銅與鐵</h2><div class="body"><ul>
 <li>SST 以功率電子取代傳統變壓器的銅與鐵，靠高頻隔離縮小體積</li>
 <li>中頻變壓器可達 10 kW/L，傳統 50 Hz 變壓器為 0.11 kW/L</li>
 <li>台達電 1.2 MW 案例：相較變壓器加整流器，重量與面積各少 30%</li>
 <li>同案例 50% 負載效率由 95.5% 提高到 97.5%</li>
-<li>商用 SST 多為 15kV 級，hyperscale 常用 34.5kV；下一代 SST 約 2029 年推出</li>
-</ul></div><div class="src">資料：台達電 OCP 簡報（SST） p.5；台達電 OCP 簡報（SST） p.10；台達電 OCP 簡報（SST） p.14；NVIDIA, 800 VDC white paper p.22；NVIDIA, 800 VDC white paper p.23</div><div class="no">11 / 14</div></section><section class="slide"><div class="kicker">5｜散熱</div><h2 class="t">散熱：氣冷到頂，改 cold plate 液冷</h2><div class="body"><ul>
+<li>商用 SST 多為 15kV 級輸入，hyperscale 常用 34.5kV；NVIDIA 預期下一代約 2029 年推出</li>
+</ul></div><div class="src">資料：台達電 OCP 簡報（SST） p.5；台達電 OCP 簡報（SST） p.10；台達電 OCP 簡報（SST） p.14；NVIDIA, 800 VDC white paper p.22；NVIDIA, 800 VDC white paper p.23</div><div class="no">11 / 14</div></section><section class="slide"><div class="kicker">5｜散熱</div><h2 class="t">散熱：高密度機櫃改 cold plate 液冷，氣冷轉為輔助</h2><div class="body"><ul>
 <li>氣冷機房 PUE 約 1.5–1.7，最多 30% 電力用在非運算</li>
 <li>旗艦機櫃的冷卻液經 manifold 流過 CPU 與 GPU 上的 cold plate</li>
 <li>DtC 液冷可帶走機櫃 70% 以上熱負載，其餘約 30% 來自記憶體、網卡與電源</li>
@@ -150,11 +150,11 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 <tbody>
 <tr>
 <td>台達電</td>
-<td>800 VDC 660kW Power Rack；預期 2027 年擴大出貨，視客戶導入</td>
+<td>800 VDC 660kW Power Rack；高壓直流產品預期 2027 年擴大出貨，視客戶導入</td>
 </tr>
 <tr>
 <td>光寶科</td>
-<td>110 kW Power Shelf 已出貨；800 VDC 預計 2027 年第一季後放量</td>
+<td>110 kW Power Shelf 已出貨；800 VDC 預計 2027 年第一季後逐步放量</td>
 </tr>
 <tr>
 <td>奇鋐</td>
