@@ -14,3 +14,5 @@ kicker: 4｜機櫃供電
 - shelf 越做越大：台達電 ORV3 由 33 kW 提高到 72 kW，輸入由 2x 30A 改為 2x 60A {C143}{C145}
 - NVIDIA 為 Vera Rubin 開發 AC 轉 54 VDC 的 110 kW power shelf {C144}
 - 低壓需要大電流，損耗、發熱與線材變粗，最後限制機櫃功率密度 {C153}
+
+→ 我們認為低壓配電已接近極限，shelf 功率與電流規格一路放大，電源廠的單櫃 content 隨之提高。

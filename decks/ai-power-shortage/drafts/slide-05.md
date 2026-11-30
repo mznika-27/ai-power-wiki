@@ -14,3 +14,5 @@ kicker: 2｜源頭
 - DGX GB rack 每櫃 18 個 compute tray，每個 tray 含 2 顆 Grace CPU 與 4 顆 Blackwell GPU {C62}
 - colo 市場平均落後旗艦：Vertiv 預估 AI pod 平均密度由 40–100 kW 提高到 100–250 kW {C70}
 - 實際耗電與供電能力是兩種口徑，不能直接相比 {C63}{C64}
+
+→ 我們認為單櫃功率是整條供應鏈的源頭變數，每往上一級，供電電壓、儲能與散熱方式都要跟著換代。

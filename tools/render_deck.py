@@ -61,6 +61,7 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 .cover::after{content:'';position:absolute;right:72px;top:72px;width:160px;height:6px;background:var(--accent)}
 .bar{position:fixed;left:0;bottom:0;height:4px;background:var(--accent);transition:width .2s}
 .hint{position:fixed;right:16px;bottom:12px;font-size:12px;color:#98a2b3}
+.take{margin-top:14px;background:#fff6ee;border-left:5px solid var(--warm);border-radius:6px;padding:10px 16px;font-size:18px;line-height:1.6}.take b{color:var(--warm);margin-right:8px}
 .body{font-size:20px!important}.body li{margin:0 0 7px}h2.t{font-size:34px!important;margin-bottom:14px}.card{padding:12px 18px!important;min-height:0!important}.card .big{font-size:30px!important;margin-bottom:4px}.card .txt{font-size:16.5px!important;line-height:1.5}.grid{gap:12px!important}.intro{font-size:19px!important;margin-bottom:12px!important}.hbar{margin:7px 0!important}.hbar .trk{height:30px!important}.hbar .val{font-size:17px!important;top:3px!important}.hbar .lab{font-size:17px!important;flex-basis:270px!important}.flow{margin:6px 0 12px!important}.flow div{font-size:17px!important;padding:10px 12px!important}.body table{font-size:18px!important}.body th,.body td{padding:7px 10px!important}
 .body{font-size:25px}
 h2.t{font-size:40px}
@@ -165,6 +166,15 @@ def render_body(layout, body):
     return markdown.markdown(clean, extensions=["tables"])
 
 
+def render_body_with_take(layout, body):
+    takes = [l[2:].strip() for l in body.splitlines() if l.startswith("→ ")]
+    rest = "\n".join(l for l in body.splitlines() if not l.startswith("→ "))
+    out = render_body(layout, rest)
+    for tk in takes:
+        out += f'<div class="take"><b>研究判斷</b>{html.escape(tk)}</div>'
+    return out
+
+
 def main():
     deck = ROOT / sys.argv[1]
     cards, _ = load_cards(deck)
@@ -179,7 +189,7 @@ def main():
         src = "" if layout == "cover" else sources_line(body, cards)
         src_html = f'<div class="src">{html.escape(src) if src else "研究判斷：綜合本簡報各頁事實的推論，未放數字"}</div>' if layout != "cover" else ""
         out.append(f'<section class="{cls.strip()}">{tag}{kicker}<h2 class="t">{html.escape(meta.get("title", ""))}</h2>'
-                   f'<div class="body">{render_body(layout, body)}</div>{src_html}<div class="no">{n} / {len(slides)}</div></section>')
+                   f'<div class="body">{render_body_with_take(layout, body)}</div>{src_html}<div class="no">{n} / {len(slides)}</div></section>')
     title = parse_draft(slides[0])[0].get("title", "deck") if slides else "deck"
     page = f"""<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{html.escape(title)}</title><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">

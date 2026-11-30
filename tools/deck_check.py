@@ -108,6 +108,10 @@ def check_drafts(deck):
         if n_chars > limit:
             errors.append(f"{p.name}: 字數 {n_chars} 超過 {layout} 版型上限 {limit}，要縮短")
         for line in content.splitlines():
+            if line.startswith("→ "):
+                if re.search(r"\d", line) or NUM_ZH.search(line):
+                    errors.append(f"{p.name}: 研究判斷框不准有數字：{line[:40]}")
+                continue
             refs = REF.findall(line)
             # flow 版型的步驟編號「1. 」是排版用，不算事實數字
             nums = nums_in(re.sub(r"^\s*\d+\.\s", "", REF.sub("", line)))

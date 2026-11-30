@@ -11,3 +11,5 @@ kicker: 5｜散熱
 - CDU｜液冷系統核心，送冷卻液並隔離 IT 迴路與廠務水 {C219}
 - 電源也液冷化：NVIDIA Gen 3 導入 100% 液冷 power shelf；台達電 HPR2 PSU 仍是風扇氣冷，操作溫度上限由 45℃ 降到 35℃ {C213}{C215}
 - 既有機房可分階段改：加裝 liquid-to-air CDU；Colovore 以 RDHx 撐到 50 kW，Vertiv 以 DtC 支援 100 kW 以上 {C216}{C217}{C218}
+
+→ 我們認為液冷滲透率提升帶動 CDU、manifold 與水冷板需求，氣冷仍要負擔殘餘熱，散熱廠的產品線兩邊都要有。

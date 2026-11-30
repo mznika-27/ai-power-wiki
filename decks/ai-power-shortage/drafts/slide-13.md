@@ -9,3 +9,5 @@ kicker: 6｜台灣供應鏈
 - 光寶科｜8.5 kW PSU 與 BBU 已量產，110 kW Power Shelf 已出貨；BBU 約占雲端產品營收 20%～25% {C240}{C228}
 - 台達電 SST｜13.8 kV 輸入、系統輸出 1200 kW 的原型；另提 Sidecar、叢集集中式、SST 或 TRU 三種方案 {C243}{C242}
 - 光寶科 MW 級｜6 組 220 kW Power Shelf 組成 1.32 MW Power Rack，5+1 備援 {C244}
+
+→ 我們認為台灣電源廠的角色由單顆 PSU 延伸到整座 power rack 與 BBU，單櫃 content 與系統整合的門檻同步提高。
