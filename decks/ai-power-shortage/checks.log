@@ -1,0 +1,365 @@
+[2026-11-30 21:41] coverage: 通過 
+[2026-11-30 21:41] cards: 306 個問題 （306 張卡）
+    - C302: companies/auras 沒有註腳 ^1
+    - C303: companies/auras 沒有註腳 ^2
+    - C304: companies/auras 沒有註腳 ^2
+    - C305: companies/auras 沒有註腳 ^3
+    - C306: companies/auras 沒有註腳 ^4
+    - C297: companies/avc 沒有註腳 ^2
+    - C298: companies/avc 沒有註腳 ^3
+    - C299: companies/avc 沒有註腳 ^4
+    - C300: companies/avc 沒有註腳 ^5
+    - C301: companies/avc 沒有註腳 ^2
+    - C264: companies/delta 沒有註腳 ^2
+    - C265: companies/delta 沒有註腳 ^3
+    - C266: companies/delta 沒有註腳 ^4
+    - C267: companies/delta 沒有註腳 ^5
+    - C268: companies/delta 沒有註腳 ^7
+    - C269: companies/delta 沒有註腳 ^8
+    - C270: companies/delta 沒有註腳 ^9
+    - C271: companies/delta 沒有註腳 ^30
+    - C272: companies/delta 沒有註腳 ^11
+    - C273: companies/delta 沒有註腳 ^12
+    - C274: companies/delta 沒有註腳 ^13
+    - C275: companies/delta 沒有註腳 ^14
+    - C276: companies/delta 沒有註腳 ^15
+    - C277: companies/delta 沒有註腳 ^16
+    - C278: companies/delta 沒有註腳 ^17
+    - C279: companies/delta 沒有註腳 ^18
+    - C280: companies/delta 沒有註腳 ^20
+    - C281: companies/delta 沒有註腳 ^22
+    - C282: companies/delta 沒有註腳 ^24
+    - C283: companies/delta 沒有註腳 ^26
+    - C284: companies/delta 沒有註腳 ^27
+    - C285: companies/delta 沒有註腳 ^28
+    - C286: companies/delta 沒有註腳 ^29
+    - C287: companies/liteon 沒有註腳 ^1
+    - C288: companies/liteon 沒有註腳 ^2
+    - C289: companies/liteon 沒有註腳 ^3
+    - C290: companies/liteon 沒有註腳 ^4
+    - C291: companies/liteon 沒有註腳 ^5
+    - C292: companies/liteon 沒有註腳 ^6
+    - C293: companies/liteon 沒有註腳 ^2
+    - C294: companies/liteon 沒有註腳 ^7
+    - C295: companies/liteon 沒有註腳 ^8
+    - C296: companies/liteon 沒有註腳 ^9
+    - C47: disputes/2030-demand-outlook 沒有註腳 ^1
+    - C48: disputes/2030-demand-outlook 沒有註腳 ^2
+    - C49: disputes/2030-demand-outlook 沒有註腳 ^3
+    - C50: disputes/2030-demand-outlook 沒有註腳 ^4
+    - C51: disputes/2030-demand-outlook 沒有註腳 ^5
+    - C52: disputes/2030-demand-outlook 沒有註腳 ^4
+    - C53: disputes/2030-demand-outlook 沒有註腳 ^1
+    - C54: disputes/2030-demand-outlook 沒有註腳 ^1
+    - C55: disputes/2030-demand-outlook 沒有註腳 ^6
+    - C56: disputes/2030-demand-outlook 沒有註腳 ^7
+    - C57: disputes/2030-demand-outlook 沒有註腳 ^8
+    - C58: disputes/2030-demand-outlook 沒有註腳 ^2
+    - C59: disputes/2030-demand-outlook 沒有註腳 ^5
+    - C25: metrics/global-dc-electricity 沒有註腳 ^1
+    - C26: metrics/global-dc-electricity 沒有註腳 ^1
+    - C27: metrics/global-dc-electricity 沒有註腳 ^2
+    - C28: metrics/global-dc-electricity 沒有註腳 ^3
+    - C29: metrics/global-dc-electricity 沒有註腳 ^4
+    - C116: metrics/interconnection-queue 沒有註腳 ^1
+    - C117: metrics/interconnection-queue 沒有註腳 ^2
+    - C118: metrics/interconnection-queue 沒有註腳 ^3
+    - C119: metrics/interconnection-queue 沒有註腳 ^4
+    - C120: metrics/interconnection-queue 沒有註腳 ^1
+    - C121: metrics/interconnection-queue 沒有註腳 ^5
+    - C122: metrics/interconnection-queue 沒有註腳 ^6
+    - C123: metrics/interconnection-queue 沒有註腳 ^2
+    - C124: metrics/interconnection-queue 沒有註腳 ^2
+    - C125: metrics/interconnection-queue 沒有註腳 ^2
+    - C126: metrics/interconnection-queue 沒有註腳 ^15
+    - C127: metrics/interconnection-queue 沒有註腳 ^16
+    - C128: metrics/interconnection-queue 沒有註腳 ^3
+    - C129: metrics/interconnection-queue 沒有註腳 ^8
+    - C130: metrics/interconnection-queue 沒有註腳 ^4
+    - C131: metrics/interconnection-queue 沒有註腳 ^9
+    - C132: metrics/interconnection-queue 沒有註腳 ^10
+    - C133: metrics/interconnection-queue 沒有註腳 ^11
+    - C134: metrics/interconnection-queue 沒有註腳 ^7
+    - C135: metrics/interconnection-queue 沒有註腳 ^12
+    - C136: metrics/interconnection-queue 沒有註腳 ^13
+    - C137: metrics/interconnection-queue 沒有註腳 ^14
+    - C78: metrics/rack-power 沒有註腳 ^14
+    - C79: metrics/rack-power 沒有註腳 ^1
+    - C80: metrics/rack-power 沒有註腳 ^2
+    - C81: metrics/rack-power 沒有註腳 ^2
+    - C82: metrics/rack-power 沒有註腳 ^3
+    - C83: metrics/rack-power 沒有註腳 ^4
+    - C84: metrics/rack-power 沒有註腳 ^5
+    - C85: metrics/rack-power 沒有註腳 ^6
+    - C86: metrics/rack-power 沒有註腳 ^7
+    - C87: metrics/rack-power 沒有註腳 ^4
+    - C88: metrics/rack-power 沒有註腳 ^8
+    - C89: metrics/rack-power 沒有註腳 ^10
+    - C90: metrics/rack-power 沒有註腳 ^11
+    - C91: metrics/rack-power 沒有註腳 ^13
+    - C30: metrics/us-dc-electricity 沒有註腳 ^2
+    - C31: metrics/us-dc-electricity 沒有註腳 ^2
+    - C32: metrics/us-dc-electricity 沒有註腳 ^3
+    - C33: metrics/us-dc-electricity 沒有註腳 ^4
+    - C34: metrics/us-dc-electricity 沒有註腳 ^5
+    - C35: metrics/us-dc-electricity 沒有註腳 ^6
+    - C36: metrics/us-dc-electricity 沒有註腳 ^4
+    - C37: metrics/us-dc-electricity 沒有註腳 ^7
+    - C38: metrics/us-dc-electricity 沒有註腳 ^7
+    - C39: metrics/us-dc-electricity 沒有註腳 ^2
+    - C40: metrics/us-dc-electricity 沒有註腳 ^8
+    - C41: metrics/us-dc-electricity 沒有註腳 ^9
+    - C42: metrics/us-dc-electricity 沒有註腳 ^10
+    - C43: metrics/us-dc-electricity 沒有註腳 ^11
+    - C44: metrics/us-dc-electricity 沒有註腳 ^12
+    - C45: metrics/us-dc-electricity 沒有註腳 ^13
+    - C46: metrics/us-dc-electricity 沒有註腳 ^14
+    - C1: topics/dc-electricity-demand 沒有註腳 ^1
+    - C2: topics/dc-electricity-demand 沒有註腳 ^14
+    - C3: topics/dc-electricity-demand 沒有註腳 ^15
+    - C4: topics/dc-electricity-demand 沒有註腳 ^11
+    - C5: topics/dc-electricity-demand 沒有註腳 ^16
+    - C6: topics/dc-electricity-demand 沒有註腳 ^18
+    - C7: topics/dc-electricity-demand 沒有註腳 ^19
+    - C8: topics/dc-electricity-demand 沒有註腳 ^12
+    - C9: topics/dc-electricity-demand 沒有註腳 ^4
+    - C10: topics/dc-electricity-demand 沒有註腳 ^5
+    - C11: topics/dc-electricity-demand 沒有註腳 ^6
+    - C12: topics/dc-electricity-demand 沒有註腳 ^7
+    - C13: topics/dc-electricity-demand 沒有註腳 ^20
+    - C14: topics/dc-electricity-demand 沒有註腳 ^8
+    - C15: topics/dc-electricity-demand 沒有註腳 ^9
+    - C16: topics/dc-electricity-demand 沒有註腳 ^21
+    - C17: topics/dc-electricity-demand 沒有註腳 ^22
+    - C18: topics/dc-electricity-demand 沒有註腳 ^13
+    - C19: topics/dc-electricity-demand 沒有註腳 ^23
+    - C20: topics/dc-electricity-demand 沒有註腳 ^24
+    - C21: topics/dc-electricity-demand 沒有註腳 ^25
+    - C22: topics/dc-electricity-demand 沒有註腳 ^26
+    - C23: topics/dc-electricity-demand 沒有註腳 ^27
+    - C24: topics/dc-electricity-demand 沒有註腳 ^10
+    - C92: topics/grid-bottleneck 沒有註腳 ^1
+    - C93: topics/grid-bottleneck 沒有註腳 ^2
+    - C94: topics/grid-bottleneck 沒有註腳 ^8
+    - C95: topics/grid-bottleneck 沒有註腳 ^9
+    - C96: topics/grid-bottleneck 沒有註腳 ^10
+    - C97: topics/grid-bottleneck 沒有註腳 ^11
+    - C98: topics/grid-bottleneck 沒有註腳 ^12
+    - C99: topics/grid-bottleneck 沒有註腳 ^13
+    - C100: topics/grid-bottleneck 沒有註腳 ^3
+    - C101: topics/grid-bottleneck 沒有註腳 ^4
+    - C102: topics/grid-bottleneck 沒有註腳 ^14
+    - C103: topics/grid-bottleneck 沒有註腳 ^5
+    - C104: topics/grid-bottleneck 沒有註腳 ^15
+    - C105: topics/grid-bottleneck 沒有註腳 ^6
+    - C106: topics/grid-bottleneck 沒有註腳 ^7
+    - C107: topics/grid-bottleneck 沒有註腳 ^16
+    - C108: topics/grid-bottleneck 沒有註腳 ^14
+    - C109: topics/grid-bottleneck 沒有註腳 ^17
+    - C110: topics/grid-bottleneck 沒有註腳 ^18
+    - C111: topics/grid-bottleneck 沒有註腳 ^19
+    - C112: topics/grid-bottleneck 沒有註腳 ^20
+    - C113: topics/grid-bottleneck 沒有註腳 ^22
+    - C114: topics/grid-bottleneck 沒有註腳 ^23
+    - C115: topics/grid-bottleneck 沒有註腳 ^24
+    - C160: topics/hvdc-800v 沒有註腳 ^1
+    - C161: topics/hvdc-800v 沒有註腳 ^2
+    - C162: topics/hvdc-800v 沒有註腳 ^3
+    - C163: topics/hvdc-800v 沒有註腳 ^5
+    - C164: topics/hvdc-800v 沒有註腳 ^6
+    - C165: topics/hvdc-800v 沒有註腳 ^7
+    - C166: topics/hvdc-800v 沒有註腳 ^8
+    - C167: topics/hvdc-800v 沒有註腳 ^9
+    - C168: topics/hvdc-800v 沒有註腳 ^10
+    - C169: topics/hvdc-800v 沒有註腳 ^11
+    - C170: topics/hvdc-800v 沒有註腳 ^12
+    - C171: topics/hvdc-800v 沒有註腳 ^13
+    - C172: topics/hvdc-800v 沒有註腳 ^26
+    - C173: topics/hvdc-800v 沒有註腳 ^14
+    - C174: topics/hvdc-800v 沒有註腳 ^15
+    - C175: topics/hvdc-800v 沒有註腳 ^16
+    - C176: topics/hvdc-800v 沒有註腳 ^17
+    - C177: topics/hvdc-800v 沒有註腳 ^19
+    - C178: topics/hvdc-800v 沒有註腳 ^20
+    - C179: topics/hvdc-800v 沒有註腳 ^21
+    - C180: topics/hvdc-800v 沒有註腳 ^22
+    - C181: topics/hvdc-800v 沒有註腳 ^7
+    - C182: topics/hvdc-800v 沒有註腳 ^23
+    - C183: topics/hvdc-800v 沒有註腳 ^24
+    - C184: topics/hvdc-800v 沒有註腳 ^25
+    - C205: topics/liquid-cooling 沒有註腳 ^1
+    - C206: topics/liquid-cooling 沒有註腳 ^2
+    - C207: topics/liquid-cooling 沒有註腳 ^3
+    - C208: topics/liquid-cooling 沒有註腳 ^4
+    - C209: topics/liquid-cooling 沒有註腳 ^5
+    - C210: topics/liquid-cooling 沒有註腳 ^6
+    - C211: topics/liquid-cooling 沒有註腳 ^7
+    - C212: topics/liquid-cooling 沒有註腳 ^8
+    - C213: topics/liquid-cooling 沒有註腳 ^9
+    - C214: topics/liquid-cooling 沒有註腳 ^10
+    - C215: topics/liquid-cooling 沒有註腳 ^12
+    - C216: topics/liquid-cooling 沒有註腳 ^13
+    - C217: topics/liquid-cooling 沒有註腳 ^14
+    - C218: topics/liquid-cooling 沒有註腳 ^15
+    - C219: topics/liquid-cooling 沒有註腳 ^16
+    - C220: topics/liquid-cooling 沒有註腳 ^17
+    - C221: topics/liquid-cooling 沒有註腳 ^18
+    - C222: topics/liquid-cooling 沒有註腳 ^19
+    - C223: topics/liquid-cooling 沒有註腳 ^20
+    - C138: topics/rack-power-delivery 沒有註腳 ^1
+    - C139: topics/rack-power-delivery 沒有註腳 ^2
+    - C140: topics/rack-power-delivery 沒有註腳 ^3
+    - C141: topics/rack-power-delivery 沒有註腳 ^6
+    - C142: topics/rack-power-delivery 沒有註腳 ^7
+    - C143: topics/rack-power-delivery 沒有註腳 ^8
+    - C144: topics/rack-power-delivery 沒有註腳 ^9
+    - C145: topics/rack-power-delivery 沒有註腳 ^10
+    - C146: topics/rack-power-delivery 沒有註腳 ^11
+    - C147: topics/rack-power-delivery 沒有註腳 ^12
+    - C148: topics/rack-power-delivery 沒有註腳 ^13
+    - C149: topics/rack-power-delivery 沒有註腳 ^14
+    - C150: topics/rack-power-delivery 沒有註腳 ^15
+    - C151: topics/rack-power-delivery 沒有註腳 ^16
+    - C152: topics/rack-power-delivery 沒有註腳 ^17
+    - C153: topics/rack-power-delivery 沒有註腳 ^18
+    - C154: topics/rack-power-delivery 沒有註腳 ^19
+    - C155: topics/rack-power-delivery 沒有註腳 ^20
+    - C156: topics/rack-power-delivery 沒有註腳 ^3
+    - C157: topics/rack-power-delivery 沒有註腳 ^4
+    - C158: topics/rack-power-delivery 沒有註腳 ^6
+    - C159: topics/rack-power-delivery 沒有註腳 ^23
+    - C60: topics/rack-power-density 沒有註腳 ^1
+    - C61: topics/rack-power-density 沒有註腳 ^2
+    - C62: topics/rack-power-density 沒有註腳 ^3
+    - C63: topics/rack-power-density 沒有註腳 ^4
+    - C64: topics/rack-power-density 沒有註腳 ^5
+    - C65: topics/rack-power-density 沒有註腳 ^6
+    - C66: topics/rack-power-density 沒有註腳 ^7
+    - C67: topics/rack-power-density 沒有註腳 ^8
+    - C68: topics/rack-power-density 沒有註腳 ^9
+    - C69: topics/rack-power-density 沒有註腳 ^10
+    - C70: topics/rack-power-density 沒有註腳 ^11
+    - C71: topics/rack-power-density 沒有註腳 ^12
+    - C72: topics/rack-power-density 沒有註腳 ^13
+    - C73: topics/rack-power-density 沒有註腳 ^14
+    - C74: topics/rack-power-density 沒有註腳 ^15
+    - C75: topics/rack-power-density 沒有註腳 ^16
+    - C76: topics/rack-power-density 沒有註腳 ^17
+    - C77: topics/rack-power-density 沒有註腳 ^19
+    - C185: topics/solid-state-transformer 沒有註腳 ^1
+    - C186: topics/solid-state-transformer 沒有註腳 ^2
+    - C187: topics/solid-state-transformer 沒有註腳 ^3
+    - C188: topics/solid-state-transformer 沒有註腳 ^4
+    - C189: topics/solid-state-transformer 沒有註腳 ^5
+    - C190: topics/solid-state-transformer 沒有註腳 ^6
+    - C191: topics/solid-state-transformer 沒有註腳 ^7
+    - C192: topics/solid-state-transformer 沒有註腳 ^8
+    - C193: topics/solid-state-transformer 沒有註腳 ^7
+    - C194: topics/solid-state-transformer 沒有註腳 ^9
+    - C195: topics/solid-state-transformer 沒有註腳 ^10
+    - C196: topics/solid-state-transformer 沒有註腳 ^11
+    - C197: topics/solid-state-transformer 沒有註腳 ^12
+    - C198: topics/solid-state-transformer 沒有註腳 ^13
+    - C199: topics/solid-state-transformer 沒有註腳 ^14
+    - C200: topics/solid-state-transformer 沒有註腳 ^8
+    - C201: topics/solid-state-transformer 沒有註腳 ^15
+    - C202: topics/solid-state-transformer 沒有註腳 ^16
+    - C203: topics/solid-state-transformer 沒有註腳 ^17
+    - C204: topics/solid-state-transformer 沒有註腳 ^17
+    - C224: topics/taiwan-supply-chain 沒有註腳 ^1
+    - C225: topics/taiwan-supply-chain 沒有註腳 ^2
+    - C226: topics/taiwan-supply-chain 沒有註腳 ^3
+    - C227: topics/taiwan-supply-chain 沒有註腳 ^4
+    - C228: topics/taiwan-supply-chain 沒有註腳 ^5
+    - C229: topics/taiwan-supply-chain 沒有註腳 ^6
+    - C230: topics/taiwan-supply-chain 沒有註腳 ^7
+    - C231: topics/taiwan-supply-chain 沒有註腳 ^8
+    - C232: topics/taiwan-supply-chain 沒有註腳 ^9
+    - C233: topics/taiwan-supply-chain 沒有註腳 ^10
+    - C234: topics/taiwan-supply-chain 沒有註腳 ^11
+    - C235: topics/taiwan-supply-chain 沒有註腳 ^12
+    - C236: topics/taiwan-supply-chain 沒有註腳 ^13
+    - C237: topics/taiwan-supply-chain 沒有註腳 ^14
+    - C238: topics/taiwan-supply-chain 沒有註腳 ^16
+    - C239: topics/taiwan-supply-chain 沒有註腳 ^17
+    - C240: topics/taiwan-supply-chain 沒有註腳 ^5
+    - C241: topics/taiwan-supply-chain 沒有註腳 ^6
+    - C242: topics/taiwan-supply-chain 沒有註腳 ^18
+    - C243: topics/taiwan-supply-chain 沒有註腳 ^32
+    - C244: topics/taiwan-supply-chain 沒有註腳 ^20
+    - C245: topics/taiwan-supply-chain 沒有註腳 ^7
+    - C246: topics/taiwan-supply-chain 沒有註腳 ^21
+    - C247: topics/taiwan-supply-chain 沒有註腳 ^22
+    - C248: topics/taiwan-supply-chain 沒有註腳 ^8
+    - C249: topics/taiwan-supply-chain 沒有註腳 ^9
+    - C250: topics/taiwan-supply-chain 沒有註腳 ^23
+    - C251: topics/taiwan-supply-chain 沒有註腳 ^24
+    - C252: topics/taiwan-supply-chain 沒有註腳 ^25
+    - C253: topics/taiwan-supply-chain 沒有註腳 ^26
+    - C254: topics/taiwan-supply-chain 沒有註腳 ^9
+    - C255: topics/taiwan-supply-chain 沒有註腳 ^27
+    - C256: topics/taiwan-supply-chain 沒有註腳 ^28
+    - C257: topics/taiwan-supply-chain 沒有註腳 ^29
+    - C258: topics/taiwan-supply-chain 沒有註腳 ^30
+    - C259: topics/taiwan-supply-chain 沒有註腳 ^29
+    - C260: topics/taiwan-supply-chain 沒有註腳 ^31
+    - C261: topics/taiwan-supply-chain 沒有註腳 ^25
+    - C262: topics/taiwan-supply-chain 沒有註腳 ^24
+    - C263: topics/taiwan-supply-chain 沒有註腳 ^27
+[2026-11-30 21:41] cards: 31 個問題 （306 張卡）
+    - C297: 數字 ['2026'] 不在 companies/avc ^2 的原句裡：台灣散熱族群中規模最大。媒體將奇鋐列為散熱族群的龍頭，2026 年 5 月單月營收 NT$15.9 
+    - C264: 數字 ['33', '5500', '800'] 不在 companies/delta ^2 的原句裡：機櫃電源從 ORV3 power shelf 延伸到 800 VDC power rack。OCP 
+    - C268: 數字 ['800'] 不在 companies/delta ^7 的原句裡：台達電另提出 Sidecar、叢集集中式、SST 或 TRU 建築級三種 800 VDC 方案，並朝
+    - C271: 數字 ['13.8', '30', '50'] 不在 companies/delta ^30 的原句裡：SST 已有 MW 級原型。OCP 簡報的 SST 以 13.8 kV 輸入、30 個模組，50℃ 
+    - C280: 數字 ['150.3'] 不在 companies/delta ^20 的原句裡：合併營收 NT$150.3 bn，年增 34%、季增 21%
+    - C281: 數字 ['114', '52818'] 不在 companies/delta ^22 的原句裡：基礎設施部門營收 NT$52,818 mn，年增 114%，占合併營收 35%
+    - C282: 數字 ['21', '75507'] 不在 companies/delta ^24 的原句裡：電源及零組件部門營收 NT$75,507 mn，年增 21%，占合併營收 50%
+    - C283: 數字 ['122906', '76'] 不在 companies/delta ^26 的原句裡：基礎設施部門營收 NT$122,906 mn，年增 76%，營收占比由 23% 升到 31%
+    - C58: 數字 ['2025'] 不在 disputes/2030-demand-outlook ^2 的原句裡：IEA 新版文字沒有給 2030 年的新 TWh 數字，945 TWh 仍是 2025 年報告的值
+    - C78: 數字 ['120'] 不在 metrics/rack-power ^14 的原句裡：約 120 kW：DGX GB rack 單櫃實際耗電；手冊同時涵蓋 GB200 與 GB300，供
+    - C87: 數字 ['1'] 不在 metrics/rack-power ^4 的原句裡：Gen 1 對應哪一代 GPU 白皮書未寫明，Gen 2 明寫 Vera Rubin NVL72
+    - C89: 數字 ['660'] 不在 metrics/rack-power ^10 的原句裡：Option A 的 Power Rack 初期每座約 660 kW，可依 2:1 供兩櫃 comp
+    - C91: 數字 ['50'] 不在 metrics/rack-power ^13 的原句裡：Vertiv 個案中，Colovore 以 RDHx 支援到 50 kW、Polar 機房支援到 1
+    - C30: 數字 ['177', '192', '2024'] 不在 metrics/us-dc-electricity ^2 的原句裡：177–192 TWh：2024 年估計實際值，美國口徑，含加密貨幣挖礦
+    - C31: 數字 ['177', '192', '2024'] 不在 metrics/us-dc-electricity ^2 的原句裡：2024 | 177–192 TWh | 估計實際，美國，含加密貨幣（EPRI）
+    - C4: 數字 ['15', '2024', '2025'] 不在 topics/dc-electricity-demand ^11 的原句裡：全球展望被供應鏈瓶頸壓住。IEA 2025 年報告的 Base Case 為 2024–2030 年
+    - C6: 數字 ['177', '192', '2024'] 不在 topics/dc-electricity-demand ^18 的原句裡：美國依專案 pipeline 推估大幅上修。EPRI 估美國 2024 年用電 177–192 TW
+    - C8: 數字 ['10', '2'] 不在 topics/dc-electricity-demand ^12 的原句裡：成長主要來自 AI server 單機功率。8 顆加速器的 AI server 可破 10 kW，2
+    - C163: 數字 ['480', '60', '800'] 不在 topics/hvdc-800v ^5 的原句裡：台達電試算每 2.5 MW data center cell、同等線損下，800V 直流兩線制的用銅
+    - C174: 數字 ['54'] 不在 topics/hvdc-800v ^15 的原句裡：進機櫃後仍先降回 54 VDC。電力經 125A 800 VDC 電纜送進 compute rack
+    - C177: 數字 ['100'] 不在 topics/hvdc-800v ^19 的原句裡：下一代 Power Rack 改 100% 液冷，BBU 與 power shelf 密度提高到每 
+    - C215: 數字 ['35', '45'] 不在 topics/liquid-cooling ^12 的原句裡：台達電 HPR2 PSU 仍為內建風扇氣冷，惟操作溫度上限由 45℃ 降到 35℃
+    - C140: 數字 ['48', '54'] 不在 topics/rack-power-delivery ^3 的原句裡：櫃內母線電壓統一以 48–54V 級距看待。DGX GB rack 的 power shelf 輸出
+    - C141: 數字 ['50', '54'] 不在 topics/rack-power-delivery ^6 的原句裡：NVIDIA 白皮書寫 54 VDC，台達電簡報寫 50V 與 48V
+    - C156: 數字 ['48', '54'] 不在 topics/rack-power-delivery ^3 的原句裡：母線電壓並列（Wiki 統一寫 48–54V 級距）：DGX 50V-51V DC
+    - C158: 數字 ['50'] 不在 topics/rack-power-delivery ^6 的原句裡：台達電 50V／48V
+    - C159: 數字 ['33'] 不在 topics/rack-power-delivery ^23 的原句裡：台達電：ORV3 HPR 33 kW、HPR2 72 kW power shelf 與 CBU sh
+    - C190: 數字 ['50'] 不在 topics/solid-state-transformer ^6 的原句裡：50% 負載下系統效率由 95.5% 提高到 97.5%
+    - C204: 數字 ['1.2'] 不在 topics/solid-state-transformer ^17 的原句裡：台達電：開發 1.2 MW SST 方案與 Z800 模組
+    - C238: 數字 ['33', '5500'] 不在 topics/taiwan-supply-chain ^16 的原句裡：台達電：ORV3 HPR 33kW 與 HPR2 72kW power shelf，搭配 5500W
+    - C243: 數字 ['13.8'] 不在 topics/taiwan-supply-chain ^32 的原句裡：SST 原型以 13.8 kV 輸入、系統輸出 1200 kW
+[2026-11-30 21:41] cards: 6 個問題 （306 張卡）
+    - C264: 數字 ['800'] 不在 companies/delta ^1^2 的原句裡：機櫃電源從 ORV3 power shelf 延伸到 800 VDC power rack。OCP 
+    - C271: 數字 ['30'] 不在 companies/delta ^10^30 的原句裡：SST 已有 MW 級原型。OCP 簡報的 SST 以 13.8 kV 輸入、30 個模組，50℃ 
+    - C4: 數字 ['2025'] 不在 topics/dc-electricity-demand ^2^11 的原句裡：全球展望被供應鏈瓶頸壓住。IEA 2025 年報告的 Base Case 為 2024–2030 年
+    - C174: 數字 ['54'] 不在 topics/hvdc-800v ^15 的原句裡：進機櫃後仍先降回 54 VDC。電力經 125A 800 VDC 電纜送進 compute rack
+    - C140: 數字 ['48', '54'] 不在 topics/rack-power-delivery ^3 的原句裡：櫃內母線電壓統一以 48–54V 級距看待。DGX GB rack 的 power shelf 輸出
+    - C156: 數字 ['48', '54'] 不在 topics/rack-power-delivery ^3 的原句裡：母線電壓並列（Wiki 統一寫 48–54V 級距）：DGX 50V-51V DC
+[2026-11-30 21:42] cards: 通過 （306 張卡）
+[2026-11-30 21:43] drafts: 7 個問題 （14 頁）
+    - slide-08.md: 數字 ['1'] 不在這一行引用的卡片裡：1. Remote power panel：供電給 power whip {C152}
+    - slide-08.md: 數字 ['2'] 不在這一行引用的卡片裡：2. Power whip：480 VAC 送進機櫃 {C138}
+    - slide-08.md: 數字 ['3'] 不在這一行引用的卡片裡：3. Power shelf：櫃內轉成 50V 級直流 {C139}{C140}
+    - slide-08.md: 數字 ['4'] 不在這一行引用的卡片裡：4. Bus bar：配電到各元件 {C152}
+    - slide-10.md: 數字 ['1'] 不在這一行引用的卡片裡：1. Option A：compute rack 旁放 Power Rack，沿用交流廠務 {C16
+    - slide-10.md: 數字 ['2'] 不在這一行引用的卡片裡：2. Option B：row 尾設 Power Center 集中整流 {C168}
+    - slide-10.md: 數字 ['3'] 不在這一行引用的卡片裡：3. Option C：data hall 級直流 power block {C169}
+[2026-11-30 21:43] drafts: 通過 （14 頁）
+[2026-11-30 21:44] render: 1 個問題 （14 頁）
+    - 第 1 頁內容溢出（高 154px、寬 0px），退回逐頁稿縮短
+[2026-11-30 21:44] render: 通過 （14 頁）
+[2026-11-30 21:45] render: 通過 （14 頁）
+[2026-11-30 21:50] drafts: 1 個問題 （14 頁）
+    - slide-10.md: 字數 205 超過 flow 版型上限 200，要縮短
+[2026-11-30 21:50] drafts: 通過 （14 頁）
+[2026-11-30 21:50] render: 通過 （14 頁）

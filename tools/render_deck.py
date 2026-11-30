@@ -14,7 +14,7 @@ import markdown
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
-from deck_check import load_cards, parse_draft, wiki_footnotes, REF  # noqa: E402
+from deck_check import load_cards, parse_draft, REF  # noqa: E402
 
 SRC_NAMES = {
     "iea-energy-ai-2025": "IEA, Energy and AI (2025)",
@@ -46,7 +46,7 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 .body{flex:1;overflow:hidden;font-size:24px;line-height:1.7}
 .body ul{margin:0;padding-left:28px}.body li{margin:0 0 14px}.body li::marker{color:var(--accent)}
 .body strong{color:var(--accent)}
-.body table{border-collapse:collapse;width:100%;font-size:21px}.body th,.body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left}
+.body table{border-collapse:collapse;width:100%;font-size:21px;margin-bottom:16px}.body th,.body td{border-bottom:1px solid var(--line);padding:10px 12px;text-align:left}
 .body th{color:var(--soft);font-weight:500;font-size:17px}
 .stat{font-size:96px;font-weight:900;color:var(--accent);line-height:1.1;margin:6px 0 14px;letter-spacing:-1px}
 .flow{display:flex;gap:14px;align-items:stretch;margin:12px 0 20px}.flow div{flex:1;border:2px solid var(--line);border-radius:12px;padding:16px 16px;font-size:20px;line-height:1.5;position:relative}
@@ -57,7 +57,7 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 .src{position:absolute;left:72px;right:140px;bottom:22px;font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:8px}
 .no{position:absolute;right:72px;bottom:22px;font-size:13px;color:var(--soft)}
 .cover{justify-content:center;background:linear-gradient(135deg,#ffffff 0%,#ffffff 60%,#eef3fc 100%)}
-.cover h2.t{font-size:54px;margin-bottom:12px}.cover .body{flex:0;font-size:24px;color:var(--soft)}
+.cover h2.t{font-size:54px;margin-bottom:12px}.cover .body{flex:none;font-size:24px;color:var(--soft)}
 .cover::after{content:'';position:absolute;right:72px;top:72px;width:160px;height:6px;background:var(--accent)}
 .bar{position:fixed;left:0;bottom:0;height:4px;background:var(--accent);transition:width .2s}
 .hint{position:fixed;right:16px;bottom:12px;font-size:12px;color:#98a2b3}
@@ -79,20 +79,20 @@ def sources_line(content, cards):
     for cid in REF.findall(content):
         if cid not in cards:
             continue
-        _, page, fn, _ = cards[cid]
-        fns = wiki_footnotes(page) or {}
-        path = ROOT / "wiki" / f"{page}.md"
-        m = re.search(rf'^\[\^{fn}\]:\s*([a-z0-9-]+)\|p(\d+)\|', path.read_text(encoding="utf-8"), re.M)
-        if m:
-            label = SRC_NAMES.get(m.group(1), m.group(1)) + (f" p.{m.group(2)}" if m.group(2) != "0" else "")
-            if label not in seen:
-                seen.append(label)
+        _, page, fns, _ = cards[cid]
+        text = (ROOT / "wiki" / f"{page}.md").read_text(encoding="utf-8")
+        for fn in fns:
+            m = re.search(rf'^\[\^{fn}\]:\s*([a-z0-9-]+)\|p(\d+)\|', text, re.M)
+            if m:
+                label = SRC_NAMES.get(m.group(1), m.group(1)) + (f" p.{m.group(2)}" if m.group(2) != "0" else "")
+                if label not in seen:
+                    seen.append(label)
     return "資料：" + "；".join(seen) if seen else ""
 
 
 def render_body(layout, body):
     body = re.sub(r"^note:.*$", "", body, flags=re.M)
-    clean = REF.sub("", body).strip()
+    clean = re.sub(r"[ 	]*\{C\d+\}", "", body).strip()  # 連同前面的空白一起拿掉，避免「Rack ；」
     if layout == "stat":
         lines = clean.splitlines()
         big = lines[0].lstrip("# ").strip()

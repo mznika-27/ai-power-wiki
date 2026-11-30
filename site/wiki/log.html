@@ -73,4 +73,8 @@ ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:va
 <li>來源更正：兩份原以為是 OCP 官方規格的檔案，其實是台達電在 OCP 的簡報，改名 delta-ocp-*</li>
 <li>台達電 3Q25 法說簡報只有財務數字、沒有資料中心產品描述，撐不起台灣供應鏈段 → 加抓台達電、光寶新聞稿、科技新報、TVBS 共 4 份公開資料</li>
 <li>lint 誤判：agent 回報「30 1200」被併成一個數字、型號 GB200 被抽出數字；我試改數字正規化反而讓 11 處原本正確的引用失敗，改回原規則，改由寫頁時換用不會誤判的原句</li>
+</ul>
+<h2>2026-11-30 簡報忠實度審查退回 Wiki 一處</h2>
+<ul>
+<li>topics/solid-state-transformer：原寫「台達電的中頻變壓器達 10 kW/L」。審查 AI 追到 raw p10，發現那是 MFT 挑戰頁上 50 Hz 對 &lt;100 kHz 的一般比較，不是台達電的產品規格，主詞寫錯。改成「台達電簡報的比較中…中頻變壓器可達 10 kW/L」。數字比對抓不到這種錯（數字都對），只有讀語意的審查抓得到。</li>
 </ul></main></div></body></html>

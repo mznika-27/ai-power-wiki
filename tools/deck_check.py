@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
 from lint import DEF, nums_in, quote_nums, NUM_ZH  # noqa: E402
 
-CARD = re.compile(r"^(C\d+)｜(.+?)｜((?:topics|metrics|companies|disputes|sources)/[a-z0-9-]+)｜\^(\d+)\s*$")
+CARD = re.compile(r"^(C\d+)｜(.+?)｜((?:topics|metrics|companies|disputes|sources)/[a-z0-9-]+)｜((?:\^\d+)+)\s*$")
 REF = re.compile(r"\{(C\d+)\}")
 MAX_CHARS = {"bullets": 230, "stat": 150, "flow": 200, "table": 260, "judge": 200, "cover": 120}
 
@@ -24,7 +24,8 @@ def wiki_footnotes(page):
     path = ROOT / "wiki" / f"{page}.md"
     if not path.exists():
         return None
-    return {m.group(1): m.group(4) for m in DEF.finditer(path.read_text(encoding="utf-8"))}
+    # DEF 是單行 pattern（^…$），要逐行比對；整份丟進 finditer 會一個都抓不到（2026-11-30 第一次跑 cards 關卡時發現）
+    return {m.group(1): m.group(4) for m in map(DEF.match, path.read_text(encoding="utf-8").splitlines()) if m}
 
 
 def load_cards(deck):
@@ -37,6 +38,7 @@ def load_cards(deck):
                     errors.append(f"{f.name}: 卡片格式不對：{line[:60]}")
                     continue
                 cid, text, page, fn = m.groups()
+                fn = re.findall(r"\d+", fn)  # 一張卡可指向多個註腳：^2^11
                 if cid in cards:
                     errors.append(f"{f.name}: 卡片編號 {cid} 重複")
                 cards[cid] = (text, page, fn, f.name)
@@ -63,12 +65,13 @@ def check_cards(deck):
         fns = wiki_footnotes(page)
         if fns is None:
             errors.append(f"{cid}: Wiki 頁 {page} 不存在")
-        elif fn not in fns:
-            errors.append(f"{cid}: {page} 沒有註腳 ^{fn}")
+        elif any(f not in fns for f in fn):
+            errors.append(f"{cid}: {page} 沒有註腳 {['^' + f for f in fn if f not in fns]}")
         else:
-            missing = sorted(nums_in(text) - quote_nums(fns[fn]))
+            pool = set().union(*(quote_nums(fns[f]) for f in fn))
+            missing = sorted(nums_in(text) - pool)
             if missing:
-                errors.append(f"{cid}: 數字 {missing} 不在 {page} ^{fn} 的原句裡：{text[:50]}")
+                errors.append(f"{cid}: 數字 {missing} 不在 {page} {'^' + '^'.join(fn)} 的原句裡：{text[:50]}")
     return errors, len(cards)
 
 
@@ -106,7 +109,8 @@ def check_drafts(deck):
             errors.append(f"{p.name}: 字數 {n_chars} 超過 {layout} 版型上限 {limit}，要縮短")
         for line in content.splitlines():
             refs = REF.findall(line)
-            nums = nums_in(REF.sub("", line))
+            # flow 版型的步驟編號「1. 」是排版用，不算事實數字
+            nums = nums_in(re.sub(r"^\s*\d+\.\s", "", REF.sub("", line)))
             if nums and layout != "cover":
                 pool = set()
                 for cid in refs:

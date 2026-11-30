@@ -21,7 +21,7 @@
 | 7 | 交件 | 全部 | `report.md`：每一關的檢查紀錄 | — | — |
 
 ## 檔案格式
-- 證據卡：`C12｜一句話事實｜topics/dc-electricity-demand｜^3`
+- 證據卡：`C12｜一句話事實｜topics/dc-electricity-demand｜^3`；一句引兩個註腳寫 `^3^5`（2026-11-30 實跑後加）
 - 逐頁稿：front matter 寫 `slide`、`title`、`layout`（cover／bullets／stat／flow／table／judge），內文每個 bullet 後面接 `{C12}` 引用卡片。
 
 ## 為什麼這樣設計
