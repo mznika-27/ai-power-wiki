@@ -1,0 +1,58 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>IEA《Key questions on energy and AI》｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html" class=on>IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>IEA《Key questions on energy and AI》</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://www.iea.org/reports/key-questions-on-energy-and-ai">https://www.iea.org/reports/key-questions-on-energy-and-ai</a></p>
+<p>IEA 在《Energy and AI》之後的更新簡報，全球口徑，形式為投影片，簡報場次標示 11 June 2026<sup class="fn"><a href="#fn1" title="iea-key-questions-2026 p.2：11 June 2026, Natalie Kauf International Energy Agency Key questions on energy and AI">1</a></sup>。文字只有標題與圖說，用電絕對值多半只畫在圖上。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>用電成長加速。五家科技公司的 capex 已大於全球油氣生產投資，資料中心用電 2025 年成長近 20%<sup class="fn"><a href="#fn2" title="iea-key-questions-2026 p.3：Capital expenditure from just five technology companies – largely on data centres – is now larger than global investment in oil and natural gas production; data centre electricity demand grew by almost 20% in 2025.">2</a></sup>。</li>
+<li>2030 年展望維持原軌跡。central outlook 大致沿用 2025 年報告的軌跡，理由是能源與科技供應鏈瓶頸壓住近期展望<sup class="fn"><a href="#fn3" title="iea-key-questions-2026 p.5：our central data centre demand outlook to 2030 remains close to the trajectory set out in our 2025 report, as bottlenecks in energy and technology supply chains constrain the near-term outlook.">3</a></sup>；瓶頸清單為 gas turbine、變壓器、併網、新輸電線、記憶體、先進封裝<sup class="fn"><a href="#fn4" title="iea-key-questions-2026 p.5：Gas turbines Transformers Grid connection New transmission lines Memory Advanced packaging">4</a></sup>。</li>
+<li>用電成長預測要靠新使用模式撐起。模型與硬體能效進步速度快於任何能源技術，投資規模與用電預測隱含 AI agent 等新模式的爆發<sup class="fn"><a href="#fn5" title="iea-key-questions-2026 p.6：The efficiency of models and hardware is improving faster than any energy technology in energy history; the level of investments and projected electricity consumption implies surging growth in new modes, like AI agents">5</a></sup>；單純文字生成的耗電極低<sup class="fn"><a href="#fn6" title="iea-key-questions-2026 p.6：Simple text generation consumes so little energy that today’s data centre electricity consumption could generate more text than the entire global adult population together could read in a year">6</a></sup>。</li>
+<li>AI-optimised 資料中心主導產業用電成長，其特殊用電需求逼著電力設備與供應鏈加速演進<sup class="fn"><a href="#fn7" title="iea-key-questions-2026 p.8：AI-optimised data centres drive electricity demand growth from the sector; their unique power needs are pushing electrical technologies and supply chains to evolve at unprecedented speeds.">7</a></sup>。</li>
+<li>選址貼近人口與電網。美國 21 座興建中的大型 AI 資料中心有 19 座位於人口 100,000 以上城市 65 km 內<sup class="fn"><a href="#fn8" title="iea-key-questions-2026 p.9：19 of the 21 large AI data centres under construction in the United States are within 65 km of a city with a population of at least 100 000.">8</a></sup>；美國資料中心 onsite 天然氣發電專案 pipeline 合計 47 GW<sup class="fn"><a href="#fn9" title="iea-key-questions-2026 p.11：Pipeline of onsite natural gas power projects for data centres in the United States Total = 47 GW">9</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>IEA 出版，全球口徑；2030 年 central outlook 沿用 2025 年報告的軌跡，文字未給新的 TWh 數字<sup class="fn"><a href="#fn3" title="iea-key-questions-2026 p.5：our central data centre demand outlook to 2030 remains close to the trajectory set out in our 2025 report, as bottlenecks in energy and technology supply chains constrain the near-term outlook.">3</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>用電 TWh、PUE、地區占比只出現在圖表座標軸，文字裡沒有，不當成數字引用；絕對值仍用 <a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a>。</li>
+<li>圖上的成長率標籤、AI 資料中心「更耗電」的倍數標籤都沒寫分母，不寫成事實。</li>
+<li>onsite 天然氣 pipeline 是容量，含開發中與提案，跟用電量不同單位。</li>
+<li>沒說明資料中心口徑是否含加密貨幣挖礦。</li>
+<li>網頁標示的發布月份與簡報頁上的場次日期不同，以 front matter 的發布月份為準，簡報日期見出處。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>IEA 自己對本十年末展望的最新口徑（維持、未上修），以及瓶頸清單；跟美國口徑的上修並列，見 <a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a>。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a></li>
+<li><a href="../topics/grid-bottleneck.html">電網瓶頸</a></li>
+<li><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>iea-key-questions-2026</b> p.2：<q>11 June 2026, Natalie Kauf International Energy Agency Key questions on energy and AI</q></li><li id="fn2"><b>iea-key-questions-2026</b> p.3：<q>Capital expenditure from just five technology companies – largely on data centres – is now larger than global investment in oil and natural gas production; data centre electricity demand grew by almost 20% in 2025.</q></li><li id="fn3"><b>iea-key-questions-2026</b> p.5：<q>our central data centre demand outlook to 2030 remains close to the trajectory set out in our 2025 report, as bottlenecks in energy and technology supply chains constrain the near-term outlook.</q></li><li id="fn4"><b>iea-key-questions-2026</b> p.5：<q>Gas turbines Transformers Grid connection New transmission lines Memory Advanced packaging</q></li><li id="fn5"><b>iea-key-questions-2026</b> p.6：<q>The efficiency of models and hardware is improving faster than any energy technology in energy history; the level of investments and projected electricity consumption implies surging growth in new modes, like AI agents</q></li><li id="fn6"><b>iea-key-questions-2026</b> p.6：<q>Simple text generation consumes so little energy that today’s data centre electricity consumption could generate more text than the entire global adult population together could read in a year</q></li><li id="fn7"><b>iea-key-questions-2026</b> p.8：<q>AI-optimised data centres drive electricity demand growth from the sector; their unique power needs are pushing electrical technologies and supply chains to evolve at unprecedented speeds.</q></li><li id="fn8"><b>iea-key-questions-2026</b> p.9：<q>19 of the 21 large AI data centres under construction in the United States are within 65 km of a city with a population of at least 100 000.</q></li><li id="fn9"><b>iea-key-questions-2026</b> p.11：<q>Pipeline of onsite natural gas power projects for data centres in the United States Total = 47 GW</q></li></ol></main></div></body></html>

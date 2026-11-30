@@ -25,18 +25,49 @@ ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:va
 <div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
 <a class="r" href="../index.html">← 回首頁</a></div>
 <div class="wrap"><nav><a href="index.html">目錄</a><a href="lint-report.html">lint 報告</a><a href="log.html">ingest 紀錄</a></nav><main><h1>目錄</h1>
-<h2>來源</h2>
-<ul>
-<li><a href="sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a>｜IEA《Energy and AI》，全球資料中心用電基準與 2030 預測</li>
-</ul>
 <h2>主題</h2>
 <ul>
-<li><a href="topics/dc-electricity-demand.html">資料中心用電需求</a>｜資料中心用電需求：多少、誰在用、為什麼長這麼快</li>
-<li><a href="topics/grid-bottleneck.html">電網瓶頸</a>｜電網瓶頸：併網排隊、輸電線、變壓器交期</li>
+<li><a href="topics/dc-electricity-demand.html">資料中心用電需求</a>｜資料中心用電需求｜資料中心用電占比不高，但成長在加速，驅動力是 AI server 的單機功率；全球展望被供應鏈瓶頸壓住，美國依專案 pipeline 推估則大幅上修，壓力先出現在局部電網。</li>
+<li><a href="topics/grid-bottleneck.html">電網瓶頸</a>｜電網瓶頸｜缺電主要卡在時間：資料中心蓋得快，輸電線、變壓器、電廠蓋得慢，新電源併網排隊愈拉愈長，新案又集中在已經很擠的電網區域。</li>
+<li><a href="topics/hvdc-800v.html">800V 高壓直流（HVDC）</a>｜800V 高壓直流（HVDC）｜機櫃功率逼近低壓配電上限，NVIDIA 帶頭改用高壓直流以降低電流、銅用量與轉換級數；過渡期先以側邊 Power Rack 接既有交流廠務，再往 row 級與 data hall 級直流配電推進，最上游接到 SST。</li>
+<li><a href="topics/liquid-cooling.html">液冷與 CDU</a>｜液冷與 CDU｜單櫃功率上升後氣冷已到物理極限，GPU、CPU 改走 cold plate 液冷，CDU 成為液冷系統的核心；記憶體、網卡與電源的殘餘熱仍靠氣冷，氣液並存，連電源本身也開始液冷化。</li>
+<li><a href="topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a>｜現行機櫃供電（48–54V）｜現行 AI 機櫃由 power shelf 把交流轉成低壓直流，經 bus bar 送到各 tray；單櫃功率上升使 shelf 越做越大，AI 負載波動又帶出 BBU、CBU 等儲能需求，機櫃內已放不下，電源開始移到側邊 power rack。</li>
+<li><a href="topics/rack-power-density.html">單櫃功率密度</a>｜單櫃功率密度｜單櫃功率一路往上的源頭在 NVLink：銅線傳輸距離有限，GPU 只能往同一櫃塞，旗艦機櫃由百 kW 級往 MW 級走，壓力往下傳到機櫃供電電壓與散熱方式。</li>
+<li><a href="topics/solid-state-transformer.html">固態變壓器（SST）</a>｜固態變壓器（SST）｜SST 以功率半導體與高頻隔離取代傳統變壓器的銅鐵，可把中壓交流直接轉成高壓直流，是高壓直流架構往上游延伸的終點；目前商用品電壓等級不足，下一代產品仍在開發，短期 data hall 級直流仍以傳統變壓器加整流為主。</li>
+<li><a href="topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a>｜台灣電源與散熱供應鏈｜台廠在 AI 機櫃的供電與散熱兩端都有公開產品，電源端由台達電、光寶科從 power shelf、BBU 延伸到高壓直流 power rack 與 SST，散熱端的營收重心則由風扇移向水冷板、manifold、CDU 與熱交換器。</li>
 </ul>
 <h2>數字</h2>
 <ul>
-<li><a href="metrics/global-dc-electricity.html">全球資料中心用電量</a>｜全球資料中心用電量</li>
+<li><a href="metrics/global-dc-electricity.html">全球資料中心用電量</a>｜全球資料中心用電量｜最新值 415 TWh</li>
+<li><a href="metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a>｜美國併網排隊（發電與儲能）｜最新值 2,061 GW</li>
+<li><a href="metrics/rack-power.html">單櫃功率</a>｜單櫃功率｜最新值 120 kW</li>
+<li><a href="metrics/us-dc-electricity.html">美國資料中心用電量</a>｜美國資料中心用電量｜最新值 177–192 TWh</li>
 </ul>
 <h2>公司</h2>
-<h2>爭議</h2></main></div></body></html>
+<ul>
+<li><a href="companies/auras.html">雙鴻（3324）</a>｜雙鴻（3324）</li>
+<li><a href="companies/avc.html">奇鋐（3017）</a>｜奇鋐（3017）</li>
+<li><a href="companies/delta.html">台達電（2308）</a>｜台達電（2308）</li>
+<li><a href="companies/liteon.html">光寶科（2301）</a>｜光寶科（2301）</li>
+</ul>
+<h2>爭議</h2>
+<ul>
+<li><a href="disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a>｜2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</li>
+</ul>
+<h2>來源</h2>
+<ul>
+<li><a href="sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a>｜台達電 3Q25 法說會簡報</li>
+<li><a href="sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a>｜台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</li>
+<li><a href="sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a>｜台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</li>
+<li><a href="sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a>｜台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</li>
+<li><a href="sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a>｜EPRI《Powering Intelligence 2026》</li>
+<li><a href="sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a>｜IEA《Energy and AI》</li>
+<li><a href="sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a>｜IEA《Key questions on energy and AI》</li>
+<li><a href="sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a>｜LBNL《Queued Up: 2026 Edition》</li>
+<li><a href="sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a>｜光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</li>
+<li><a href="sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment &amp; Execution》</a>｜NVIDIA《800 VDC Architecture: Industry Alignment &amp; Execution》</li>
+<li><a href="sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a>｜NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</li>
+<li><a href="sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a>｜科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</li>
+<li><a href="sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a>｜TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</li>
+<li><a href="sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a>｜Vertiv《Transforming colocation facilities to meet demand for AI compute》</li>
+</ul></main></div></body></html>

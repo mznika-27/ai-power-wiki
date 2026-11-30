@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html" class=on>台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://www.opencompute.org">https://www.opencompute.org</a></p>
+<p>台達電 R&amp;D 主管在 OCP Rack &amp; Power 發表的技術簡報，比較 ORV3 HPR 與 HPR2 兩代 PSU 與 power shelf，並展示 CBU 與 HVDC 原型。這是台達電的廠商簡報，不是 OCP 官方規格書<sup class="fn"><a href="#fn1" title="delta-ocp-orv3-psu-shelf p.2：R&amp;D Engineering Director/ Delta Electronics RACK &amp; POWER">1</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>shelf 功率一代翻倍以上。ORV3 HPR power shelf 輸出 33 kW、HPR2 為 72 kW<sup class="fn"><a href="#fn2" title="delta-ocp-orv3-psu-shelf p.5：Input Voltage range 180 ~ 305Vac 180 ~ 305Vac Output Power 33kW 72kW">2</a></sup>；單顆 PSU 由 5500W 提高到 12kW<sup class="fn"><a href="#fn3" title="delta-ocp-orv3-psu-shelf p.14：ORV3 HPR 1OU 33kW Power Shelf ORV3 HPR 5500W PSU">3</a></sup><sup class="fn"><a href="#fn4" title="delta-ocp-orv3-psu-shelf p.14：ORV3 HPR2 1OU 72kW Power Shelf ORV3 HPR2 12kW PSU">4</a></sup>。</li>
+<li>效率持平、散熱條件變嚴。兩代含風扇損耗的效率同為峰值 97.5%、滿載 96.5%<sup class="fn"><a href="#fn5" title="delta-ocp-orv3-psu-shelf p.5：Efficiency (incl. Fan power losses) 97.5%  peak  ; 96.5 @ 100% load">5</a></sup>；HPR2 操作溫度上限由 45℃ 降到 35℃，兩代都用內建風扇氣冷<sup class="fn"><a href="#fn6" title="delta-ocp-orv3-psu-shelf p.5：Operating Temperature -5℃ ~ +45℃ -5℃ ~ +35℃">6</a></sup><sup class="fn"><a href="#fn7" title="delta-ocp-orv3-psu-shelf p.5：Cooling Internal fan Internal fan">7</a></sup>。</li>
+<li>規格加入 AI 負載波動。HPR2 的 AI pulse load 規格由 136% 提高到 140%（≤50ms）<sup class="fn"><a href="#fn8" title="delta-ocp-orv3-psu-shelf p.7：Updated AI pulse load ≤136% ≤50ms, ≤160% ≤400us, ≤100% ≥1s ≤140% ≤50ms, ≤160% ≤400us,">8</a></sup>；台達電以 CBU 儲能削減 AC PSU 輸入端的功率尖峰，CBU shelf 為 24kW pulse<sup class="fn"><a href="#fn9" title="delta-ocp-orv3-psu-shelf p.11：Energy storage systems help to reduce input side power peaks of the AC PSU and improve system reliability">9</a></sup><sup class="fn"><a href="#fn10" title="delta-ocp-orv3-psu-shelf p.14：CBU Shelf  24kW pulse">10</a></sup>。</li>
+<li>機櫃空間不足，電源移往側邊。典型 AI rack 四分之三空間被 AI server 占用，沒有空間再加 power shelf 與 BBU<sup class="fn"><a href="#fn11" title="delta-ocp-orv3-psu-shelf p.16：• ¾ of the Rack occupied by AI servers • No room for additional Power Shelves (needed for further power increase) • No room for BBU (needed for Backup)">11</a></sup>，簡報以 side power rack 收納 PDU、BBU、CBU 與 power shelf<sup class="fn"><a href="#fn12" title="delta-ocp-orv3-psu-shelf p.16：Side Power Rack PDU BBU CBU Power Shelf">12</a></sup>。</li>
+<li>HVDC 原型。台達電展示 HVDC CBU（EDLC）16kW 原型，符合 UL1973、UL810A<sup class="fn"><a href="#fn13" title="delta-ocp-orv3-psu-shelf p.18：HVDC CBU EDLC 16kW UL1973, UL810A compliance">13</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>台達電簡報，講者為台達電 R&amp;D 主管，屬廠商規格，不是 OCP 正式規格書<sup class="fn"><a href="#fn1" title="delta-ocp-orv3-psu-shelf p.2：R&amp;D Engineering Director/ Delta Electronics RACK &amp; POWER">1</a></sup>。</li>
+<li>規格表標題寫 PSU，惟 33 kW／72 kW 在產品頁對應的是 power shelf 輸出，單顆 PSU 為 5500W／12kW<sup class="fn"><a href="#fn2" title="delta-ocp-orv3-psu-shelf p.5：Input Voltage range 180 ~ 305Vac 180 ~ 305Vac Output Power 33kW 72kW">2</a></sup><sup class="fn"><a href="#fn3" title="delta-ocp-orv3-psu-shelf p.14：ORV3 HPR 1OU 33kW Power Shelf ORV3 HPR 5500W PSU">3</a></sup><sup class="fn"><a href="#fn4" title="delta-ocp-orv3-psu-shelf p.14：ORV3 HPR2 1OU 72kW Power Shelf ORV3 HPR2 12kW PSU">4</a></sup>。</li>
+<li>母線電壓只寫 12V/50V，沒有機櫃總功率數字<sup class="fn"><a href="#fn14" title="delta-ocp-orv3-psu-shelf p.4：HPR, HPR2 12V/50V distributed serverDistributed PSU">14</a></sup>。</li>
+<li>效率為含風扇損耗的廠商規格值<sup class="fn"><a href="#fn5" title="delta-ocp-orv3-psu-shelf p.5：Efficiency (incl. Fan power losses) 97.5%  peak  ; 96.5 @ 100% load">5</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>效率曲線、GPU load profile、CBU 運作原理等頁只有標題，圖表沒有抽出文字。</li>
+<li>33 kW 與 DGX 手冊每 shelf 33 kW 數字相同，口徑為輸出與輸入之差<sup class="fn"><a href="#fn2" title="delta-ocp-orv3-psu-shelf p.5：Input Voltage range 180 ~ 305Vac 180 ~ 305Vac Output Power 33kW 72kW">2</a></sup>，見 <a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a>。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>台達電 ORV3 power shelf、PSU、CBU 的規格出處，可推算每櫃電源 content 隨世代的變化。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a></li>
+<li><a href="../topics/rack-power-density.html">單櫃功率密度</a></li>
+<li><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a></li>
+<li><a href="../topics/liquid-cooling.html">液冷與 CDU</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>delta-ocp-orv3-psu-shelf</b> p.2：<q>R&amp;D Engineering Director/ Delta Electronics RACK &amp; POWER</q></li><li id="fn2"><b>delta-ocp-orv3-psu-shelf</b> p.5：<q>Input Voltage range 180 ~ 305Vac 180 ~ 305Vac Output Power 33kW 72kW</q></li><li id="fn3"><b>delta-ocp-orv3-psu-shelf</b> p.14：<q>ORV3 HPR 1OU 33kW Power Shelf ORV3 HPR 5500W PSU</q></li><li id="fn4"><b>delta-ocp-orv3-psu-shelf</b> p.14：<q>ORV3 HPR2 1OU 72kW Power Shelf ORV3 HPR2 12kW PSU</q></li><li id="fn5"><b>delta-ocp-orv3-psu-shelf</b> p.5：<q>Efficiency (incl. Fan power losses) 97.5%  peak  ; 96.5 @ 100% load</q></li><li id="fn6"><b>delta-ocp-orv3-psu-shelf</b> p.5：<q>Operating Temperature -5℃ ~ +45℃ -5℃ ~ +35℃</q></li><li id="fn7"><b>delta-ocp-orv3-psu-shelf</b> p.5：<q>Cooling Internal fan Internal fan</q></li><li id="fn8"><b>delta-ocp-orv3-psu-shelf</b> p.7：<q>Updated AI pulse load ≤136% ≤50ms, ≤160% ≤400us, ≤100% ≥1s ≤140% ≤50ms, ≤160% ≤400us,</q></li><li id="fn9"><b>delta-ocp-orv3-psu-shelf</b> p.11：<q>Energy storage systems help to reduce input side power peaks of the AC PSU and improve system reliability</q></li><li id="fn10"><b>delta-ocp-orv3-psu-shelf</b> p.14：<q>CBU Shelf  24kW pulse</q></li><li id="fn11"><b>delta-ocp-orv3-psu-shelf</b> p.16：<q>• ¾ of the Rack occupied by AI servers • No room for additional Power Shelves (needed for further power increase) • No room for BBU (needed for Backup)</q></li><li id="fn12"><b>delta-ocp-orv3-psu-shelf</b> p.16：<q>Side Power Rack PDU BBU CBU Power Shelf</q></li><li id="fn13"><b>delta-ocp-orv3-psu-shelf</b> p.18：<q>HVDC CBU EDLC 16kW UL1973, UL810A compliance</q></li><li id="fn14"><b>delta-ocp-orv3-psu-shelf</b> p.4：<q>HPR, HPR2 12V/50V distributed serverDistributed PSU</q></li></ol></main></div></body></html>

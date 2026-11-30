@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>台達電 3Q25 法說會簡報｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html" class=on>台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>台達電 3Q25 法說會簡報</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://www.deltaww.com/zh-TW/investors">https://www.deltaww.com/zh-TW/investors</a></p>
+<p>台達電 2025 年第三季法人說明會簡報，中英對照，內容只有合併財務數字、部門表與事業類別清單<sup class="fn"><a href="#fn1" title="delta-3q25-ir p.1：台達電子2025年第三季財報法人說明會">1</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>單季合併營收 NT$150.3 bn，年增 34%、季增 21%<sup class="fn"><a href="#fn2" title="delta-3q25-ir p.4：150.3 Sales 營收">2</a></sup><sup class="fn"><a href="#fn3" title="delta-3q25-ir p.4：營收 +34% +21%">3</a></sup>。毛利率 34.9%，營業利益率 16.5% 為五季最高<sup class="fn"><a href="#fn4" title="delta-3q25-ir p.4：GPM 34.9% 30.8% 31.8% 35.5% 34.9%">4</a></sup><sup class="fn"><a href="#fn5" title="delta-3q25-ir p.5：OPM 14.6% 9.4% 11.8% 15.1% 16.5%">5</a></sup>。</li>
+<li>基礎設施部門是成長主力。3Q25 營收 NT$52,818 mn，年增 114%、季增 49%，部門利益 NT$8,754 mn，年增 365%<sup class="fn"><a href="#fn6" title="delta-3q25-ir p.6：基礎設施 52,818 +114% +49% 8,754 +365% +74%">6</a></sup>；營收占比由去年同期的 22% 升到 35%<sup class="fn"><a href="#fn7" title="delta-3q25-ir p.6：22% 28% 35% 3Q24 2Q25 3Q25">7</a></sup>。</li>
+<li>電源及零組件仍是最大部門。3Q25 營收 NT$75,507 mn，年增 21%、季增 18%，營收占比 50%<sup class="fn"><a href="#fn8" title="delta-3q25-ir p.6：75,507 +21% +18% 16,190 +17% +20%">8</a></sup><sup class="fn"><a href="#fn9" title="delta-3q25-ir p.6：55% 52% 50% 11% 9% 6% 12% 11% 9% 22% 28% 35% 3Q24 2Q25 3Q25">9</a></sup>。</li>
+<li>前三季累計基礎設施營收 NT$122,906 mn，年增 76%，營收占比由 23% 升到 31%<sup class="fn"><a href="#fn10" title="delta-3q25-ir p.14：基礎設施 122,906 +76% 17,420 +546%">10</a></sup><sup class="fn"><a href="#fn11" title="delta-3q25-ir p.14：53% 51% 11% 8% 13% 10% 23% 31% YT3Q24 YT3Q25">11</a></sup>。</li>
+<li>事業類別上，基礎設施含資通訊基礎設施與電源與能源解決方案<sup class="fn"><a href="#fn12" title="delta-3q25-ir p.19：• Information &amp; Communication Technology Infrastructure • Power &amp; Energy Solutions Infrastructure">12</a></sup>；電源及零組件含零組件、電源與系統、風扇與熱管理<sup class="fn"><a href="#fn13" title="delta-3q25-ir p.19：• Components • Power and System • Fans &amp; Thermal Management">13</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>財務數字依 IFRS 編製，合併數字經會計師核閱<sup class="fn"><a href="#fn14" title="delta-3q25-ir p.2：The financial numbers hereby are based on International Financial Reporting Standards (IFRS)">14</a></sup><sup class="fn"><a href="#fn15" title="delta-3q25-ir p.2：Cumulative consolidated numbers have been reviewed by CPA">15</a></sup>。</li>
+<li>合併數字單位為新台幣十億元，部門表單位為新台幣百萬元，欄位為營收、年增、季增、部門利益、年增、季增<sup class="fn"><a href="#fn16" title="delta-3q25-ir p.6：NT$ million 新台幣百萬元 Sales Y/Y Q/Q Profits Y/Y Q/Q">16</a></sup><sup class="fn"><a href="#fn17" title="delta-3q25-ir p.4：NT$ billion 新台幣十億元">17</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>部門利益與合併營業利益口徑不同，不要混用。</li>
+<li>營收占比是長條圖抽出的數字，原文沒有標部門名，對應關係依圖例順序推定，並以部門營收除以合併營收驗算一致。</li>
+<li>簡報全文沒有出現 AI、資料中心、power shelf、BBU、HVDC、液冷、CDU 等字眼，基礎設施部門高成長的來源簡報未說明，資料中心產品要另找新聞稿與法說報導。</li>
+<li>事業類別清單是版面抽字，部門與項目分行錯置，風扇與熱管理歸電源及零組件屬依版面推定。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>台達電部門結構與基礎設施部門成長的官方數字；較新的單季營收與 AI 營收占比見 <a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a>。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../companies/delta.html">台達電（2308）</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>delta-3q25-ir</b> p.1：<q>台達電子2025年第三季財報法人說明會</q></li><li id="fn2"><b>delta-3q25-ir</b> p.4：<q>150.3 Sales 營收</q></li><li id="fn3"><b>delta-3q25-ir</b> p.4：<q>營收 +34% +21%</q></li><li id="fn4"><b>delta-3q25-ir</b> p.4：<q>GPM 34.9% 30.8% 31.8% 35.5% 34.9%</q></li><li id="fn5"><b>delta-3q25-ir</b> p.5：<q>OPM 14.6% 9.4% 11.8% 15.1% 16.5%</q></li><li id="fn6"><b>delta-3q25-ir</b> p.6：<q>基礎設施 52,818 +114% +49% 8,754 +365% +74%</q></li><li id="fn7"><b>delta-3q25-ir</b> p.6：<q>22% 28% 35% 3Q24 2Q25 3Q25</q></li><li id="fn8"><b>delta-3q25-ir</b> p.6：<q>75,507 +21% +18% 16,190 +17% +20%</q></li><li id="fn9"><b>delta-3q25-ir</b> p.6：<q>55% 52% 50% 11% 9% 6% 12% 11% 9% 22% 28% 35% 3Q24 2Q25 3Q25</q></li><li id="fn10"><b>delta-3q25-ir</b> p.14：<q>基礎設施 122,906 +76% 17,420 +546%</q></li><li id="fn11"><b>delta-3q25-ir</b> p.14：<q>53% 51% 11% 8% 13% 10% 23% 31% YT3Q24 YT3Q25</q></li><li id="fn12"><b>delta-3q25-ir</b> p.19：<q>• Information &amp; Communication Technology Infrastructure • Power &amp; Energy Solutions Infrastructure</q></li><li id="fn13"><b>delta-3q25-ir</b> p.19：<q>• Components • Power and System • Fans &amp; Thermal Management</q></li><li id="fn14"><b>delta-3q25-ir</b> p.2：<q>The financial numbers hereby are based on International Financial Reporting Standards (IFRS)</q></li><li id="fn15"><b>delta-3q25-ir</b> p.2：<q>Cumulative consolidated numbers have been reviewed by CPA</q></li><li id="fn16"><b>delta-3q25-ir</b> p.6：<q>NT$ million 新台幣百萬元 Sales Y/Y Q/Q Profits Y/Y Q/Q</q></li><li id="fn17"><b>delta-3q25-ir</b> p.4：<q>NT$ billion 新台幣十億元</q></li></ol></main></div></body></html>

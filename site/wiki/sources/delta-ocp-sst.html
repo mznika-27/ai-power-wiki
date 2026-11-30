@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html" class=on>台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://www.opencompute.org">https://www.opencompute.org</a></p>
+<p>台達電 R&amp;D 副總在 OCP Rack &amp; Power 發表的 SST 技術簡報，說明現行交流配電的極限、HVDC 架構與台達電 SST 原型。這是台達電的廠商簡報，不是 OCP 官方規格書；數字多為台達電原型或試算<sup class="fn"><a href="#fn1" title="delta-ocp-sst p.2：VP, R&amp;D Delta Electronics RACK &amp; POWER">1</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>現行配電已到極限。現行架構由 10~35 kVac 進線、降到 480Vac，再於機櫃內轉 50 Vdc<sup class="fn"><a href="#fn2" title="delta-ocp-sst p.4：10 ~ 35 kVac 480 Vac Diesel Generator ATS 277 / 480VacSubstation Transformer 50 Vdc AI Server Racks">2</a></sup>；簡報指出 50V rack bus 與 480Vac 皆已到極限，需要 HVDC 配電<sup class="fn"><a href="#fn3" title="delta-ocp-sst p.4：Better Electricity Distribution • Limitation of the 50V rack bus • Limitation of existing 480Vac • HVDC distribution required">3</a></sup>。</li>
+<li>高壓直流省銅。每 2.5 MW data center cell、同等線損下，800V 直流兩線制的用銅比 480V AC 少 60%<sup class="fn"><a href="#fn4" title="delta-ocp-sst p.7：480V AC* 1.53 m3 600V AC 0.98 m3 (36%↓) 800 DC, 2W 0.61 m3 (60%↓) ±400V DC, 3W 0.92 m3 (40%↓)">4</a></sup><sup class="fn"><a href="#fn5" title="delta-ocp-sst p.7：For Identical Cable Loss Per 2.5 MW Data Center Cell">5</a></sup>。</li>
+<li>SST 以矽取代銅鐵。SST 以功率電子取代傳統變壓器的銅與鐵<sup class="fn"><a href="#fn6" title="delta-ocp-sst p.5：SST utilizes more power electronics (Si) to replace the traditional Cu and Fe.">6</a></sup>，中頻變壓器功率密度達 10 kW/L，傳統 50 Hz 變壓器為 0.11 kW/L<sup class="fn"><a href="#fn7" title="delta-ocp-sst p.10：• 50 Hz • 0.11 kW/L • η = 99% • 1000 W loss • &lt;100 kHz • 10 kW/L • η = 99.76% • 450 W Loss">7</a></sup>。</li>
+<li>原型系統省重量與面積。台達電 1.2 MW SST 方案比變壓器加整流器重量與安裝面積各少 30%<sup class="fn"><a href="#fn8" title="delta-ocp-sst p.14：Weight ↓30% Installation Area ↓30% Efficiency @50% load ↑2% Example: 1.2 MW SST-based Solution">8</a></sup>，50% 負載效率由 95.5% 提高到 97.5%<sup class="fn"><a href="#fn9" title="delta-ocp-sst p.14：5.8 ton 4.96 m2 95.5% 4 ton 3.39 m2 97.5%">9</a></sup>。</li>
+<li>機櫃功率標註。簡報標示 Rubin Ultra 機櫃 600kW<sup class="fn"><a href="#fn10" title="delta-ocp-sst p.3：Rubin Ultra Rack: 600kW">10</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>台達電簡報，講者為台達電 R&amp;D 副總，屬廠商資料，不是 OCP 正式規格書<sup class="fn"><a href="#fn1" title="delta-ocp-sst p.2：VP, R&amp;D Delta Electronics RACK &amp; POWER">1</a></sup>。</li>
+<li>Rubin Ultra 機櫃 600kW 只是投影片標註，沒說明是 TDP、額定還是供電能力<sup class="fn"><a href="#fn10" title="delta-ocp-sst p.3：Rubin Ultra Rack: 600kW">10</a></sup>。</li>
+<li>用銅比較同頁有兩個基準，表頭為同等損耗 35 kW，頁尾為每 2.5 MW data center cell，簡報沒有說明兩者關係<sup class="fn"><a href="#fn5" title="delta-ocp-sst p.7：For Identical Cable Loss Per 2.5 MW Data Center Cell">5</a></sup><sup class="fn"><a href="#fn11" title="delta-ocp-sst p.7：Voltage Cu utilization for identical loss (35 kW)">11</a></sup>。</li>
+<li>600kW／channel 的效率 98.5% 為單通道測試條件，95.5%／97.5% 為 50% 負載下的整套系統效率，兩者口徑不同<sup class="fn"><a href="#fn8" title="delta-ocp-sst p.14：Weight ↓30% Installation Area ↓30% Efficiency @50% load ↑2% Example: 1.2 MW SST-based Solution">8</a></sup><sup class="fn"><a href="#fn9" title="delta-ocp-sst p.14：5.8 ton 4.96 m2 95.5% 4 ton 3.39 m2 97.5%">9</a></sup><sup class="fn"><a href="#fn12" title="delta-ocp-sst p.9：600kW / channel 98.5% eff., &lt; 5% THD, 0.99 PF">12</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>美國資料中心用電占比圖的各數字無法對應年份，不從這份引用。</li>
+<li>架構圖上各段轉換效率抽字後無法對應到哪一級，未引用。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>台達電 SST 原型規格與 HVDC 省銅試算的出處，可對照 NVIDIA 白皮書的 SST 時程。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../metrics/rack-power.html">單櫃功率</a></li>
+<li><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a></li>
+<li><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a></li>
+<li><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a></li>
+<li><a href="../topics/rack-power-density.html">單櫃功率密度</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>delta-ocp-sst</b> p.2：<q>VP, R&amp;D Delta Electronics RACK &amp; POWER</q></li><li id="fn2"><b>delta-ocp-sst</b> p.4：<q>10 ~ 35 kVac 480 Vac Diesel Generator ATS 277 / 480VacSubstation Transformer 50 Vdc AI Server Racks</q></li><li id="fn3"><b>delta-ocp-sst</b> p.4：<q>Better Electricity Distribution • Limitation of the 50V rack bus • Limitation of existing 480Vac • HVDC distribution required</q></li><li id="fn4"><b>delta-ocp-sst</b> p.7：<q>480V AC* 1.53 m3 600V AC 0.98 m3 (36%↓) 800 DC, 2W 0.61 m3 (60%↓) ±400V DC, 3W 0.92 m3 (40%↓)</q></li><li id="fn5"><b>delta-ocp-sst</b> p.7：<q>For Identical Cable Loss Per 2.5 MW Data Center Cell</q></li><li id="fn6"><b>delta-ocp-sst</b> p.5：<q>SST utilizes more power electronics (Si) to replace the traditional Cu and Fe.</q></li><li id="fn7"><b>delta-ocp-sst</b> p.10：<q>• 50 Hz • 0.11 kW/L • η = 99% • 1000 W loss • &lt;100 kHz • 10 kW/L • η = 99.76% • 450 W Loss</q></li><li id="fn8"><b>delta-ocp-sst</b> p.14：<q>Weight ↓30% Installation Area ↓30% Efficiency @50% load ↑2% Example: 1.2 MW SST-based Solution</q></li><li id="fn9"><b>delta-ocp-sst</b> p.14：<q>5.8 ton 4.96 m2 95.5% 4 ton 3.39 m2 97.5%</q></li><li id="fn10"><b>delta-ocp-sst</b> p.3：<q>Rubin Ultra Rack: 600kW</q></li><li id="fn11"><b>delta-ocp-sst</b> p.7：<q>Voltage Cu utilization for identical loss (35 kW)</q></li><li id="fn12"><b>delta-ocp-sst</b> p.9：<q>600kW / channel 98.5% eff., &lt; 5% THD, 0.99 PF</q></li></ol></main></div></body></html>

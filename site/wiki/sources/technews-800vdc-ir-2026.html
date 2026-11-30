@@ -1,0 +1,57 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html" class=on>科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://technews.tw/2026/10/27/800-vdc-outlook-optimistic-next-year-delta-electronics-liteon-technology-investor-conferences-key-progress/">https://technews.tw/2026/10/27/800-vdc-outlook-optimistic-next-year-delta-electronics-liteon-technology-investor-conferences-key-progress/</a></p>
+<p>科技新報在台達電、光寶科第三季法說前刊出的前瞻報導，彙整兩家公司的單季營收、AI 營收占比與高壓直流產品時程<sup class="fn"><a href="#fn1" title="technews-800vdc-ir-2026 p.0：台達電 、 光寶科 將分別於 10 月 29 日及 30 日召開第三季法人說明會，市場聚焦第四季新產品量產及出貨進度、AI 業務成長，以及明年營運展望。">1</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>台達電第三季營收 1,970.59 億元，季增 7.53%、年增 31.09%<sup class="fn"><a href="#fn2" title="technews-800vdc-ir-2026 p.0：台達電第三季營收 1,970.59 億元，季增 7.53％、年增 31.09％。">2</a></sup>；董事長鄭平表示今年 AI 相關營收占比將超過 25%，液冷產品約 12%<sup class="fn"><a href="#fn3" title="technews-800vdc-ir-2026 p.0：台達電董事長鄭平表示，今年 AI 相關營收占比將超過 25%，液冷產品營收占比也可望達約 12%。">3</a></sup>。</li>
+<li>台達電 ±400 V 及 800 V 高壓直流產品規劃第三季量產、第四季少量出貨，2027 年出貨擴大，惟仍視客戶導入而定<sup class="fn"><a href="#fn4" title="technews-800vdc-ir-2026 p.0：在 HVDC 方面，台達電董事長鄭平先前表示，±400 V 及 800 V 高壓直流電源產品規劃於第三季量產、第四季少量出貨，預期 2027 年出貨規模將進一步擴大，實際進度仍須視客戶導入情況而定。">4</a></sup>。另提出 Sidecar、叢集集中式、SST 或 TRU 建築級三種 800 VDC 供電方案，並朝 2028 年原生直流供電布局<sup class="fn"><a href="#fn5" title="technews-800vdc-ir-2026 p.0：台達電針對不同資料中心需求提出三種 800 VDC 供電方案，包括配置於運算機櫃旁的 Sidecar、針對運算叢集的集中式供電，以及透過 SST 或變壓整流單元（TRU），將中壓交流電直接轉換為 800 VDC 的建築級供電架構。">5</a></sup><sup class="fn"><a href="#fn6" title="technews-800vdc-ir-2026 p.0：隨相關技術持續演進，台達電也朝 2028 年支援原生直流供電架構的方向布局。">6</a></sup>。</li>
+<li>台達電在 OCP 展出 660 kW Power Rack<sup class="fn"><a href="#fn7" title="technews-800vdc-ir-2026 p.0：台達電今年 10 月於開放運算計畫（OCP）全球高峰會展示 660 kW Power Rack">7</a></sup>，並推進液冷電源供應器、展出 2.5 MW 液冷 CDU<sup class="fn"><a href="#fn8" title="technews-800vdc-ir-2026 p.0：台達電也推進液冷電源供應器，並展示散熱能力達 2.5 MW 的液冷 CDU">8</a></sup>。</li>
+<li>光寶科第三季營收約 574.46 億元，季增 9%、年增約 28%<sup class="fn"><a href="#fn9" title="technews-800vdc-ir-2026 p.0：第三季合併營收約 574.46 億元，季增 9%、年增約 28%，創下近年單季新高。">9</a></sup>；8.5 kW PSU 與 BBU 已量產，BBU 約占雲端產品營收 20%～25%，110 kW Power Shelf 已出貨<sup class="fn"><a href="#fn10" title="technews-800vdc-ir-2026 p.0：新一代 8.5 kW 電源供應器（PSU）與電池備援單元（BBU）已進入量產，BBU 約占雲端產品營收 20%～25%，110 kW Power Shelf 也已順利出貨。">10</a></sup>，今年 AI 相關營收占比有望突破 30%<sup class="fn"><a href="#fn11" title="technews-800vdc-ir-2026 p.0：光寶科總經理邱森彬先前表示，今年 AI 相關營收占比有望突破 30%。">11</a></sup>。</li>
+<li>光寶科 800 VDC 產品 8 月送樣、預計 11 月少量出貨、2027 年第一季後放量<sup class="fn"><a href="#fn12" title="technews-800vdc-ir-2026 p.0：在 800 VDC 產品進度方面，邱森彬表示，相關產品已於今年 8 月展開送樣驗證，預計 11 月進入少量出貨階段，並於 2027 年第一季後逐步放量。">12</a></sup>；OCP 展出 6 組 220 kW Power Shelf 組成的 1.32 MW Power Rack，5+1 備援，搭配 180 kW BBU、CBU 與 DC PDU<sup class="fn"><a href="#fn13" title="technews-800vdc-ir-2026 p.0：光寶科展示 MW 級 Power Rack，整合 6 組 220 kW Power Shelf，總裝置容量達 1.32 MW，採 5+1 備援設計，並搭配 180 kW BBU、電容緩衝單元（CBU）及直流配電設備（DC PDU）">13</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>媒體報導，時程與占比多為轉述董事長、總經理先前的公開說法<sup class="fn"><a href="#fn4" title="technews-800vdc-ir-2026 p.0：在 HVDC 方面，台達電董事長鄭平先前表示，±400 V 及 800 V 高壓直流電源產品規劃於第三季量產、第四季少量出貨，預期 2027 年出貨規模將進一步擴大，實際進度仍須視客戶導入情況而定。">4</a></sup><sup class="fn"><a href="#fn11" title="technews-800vdc-ir-2026 p.0：光寶科總經理邱森彬先前表示，今年 AI 相關營收占比有望突破 30%。">11</a></sup>，屬法說前資訊，以法說會實際口徑為準。</li>
+<li>營收為單季合併營收，單位新台幣億元<sup class="fn"><a href="#fn2" title="technews-800vdc-ir-2026 p.0：台達電第三季營收 1,970.59 億元，季增 7.53％、年增 31.09％。">2</a></sup><sup class="fn"><a href="#fn9" title="technews-800vdc-ir-2026 p.0：第三季合併營收約 574.46 億元，季增 9%、年增約 28%，創下近年單季新高。">9</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>報導刊於發稿當年，文中「今年」「第三季」「第四季」都指發稿當年。</li>
+<li>AI 相關營收占比、液冷占比是公司對全年的口頭預估，沒有定義分母與產品範圍。</li>
+<li>報導末段引用的第三方滲透率預估不採用。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>台達電、光寶科高壓直流產品的量產時程與 BBU 營收占比，是目前能公開引用的最新口徑；台達電較舊的部門數字見 <a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a>。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../companies/delta.html">台達電（2308）</a></li>
+<li><a href="../companies/liteon.html">光寶科（2301）</a></li>
+<li><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電 、 光寶科 將分別於 10 月 29 日及 30 日召開第三季法人說明會，市場聚焦第四季新產品量產及出貨進度、AI 業務成長，以及明年營運展望。</q></li><li id="fn2"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電第三季營收 1,970.59 億元，季增 7.53％、年增 31.09％。</q></li><li id="fn3"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電董事長鄭平表示，今年 AI 相關營收占比將超過 25%，液冷產品營收占比也可望達約 12%。</q></li><li id="fn4"><b>technews-800vdc-ir-2026</b> p.0：<q>在 HVDC 方面，台達電董事長鄭平先前表示，±400 V 及 800 V 高壓直流電源產品規劃於第三季量產、第四季少量出貨，預期 2027 年出貨規模將進一步擴大，實際進度仍須視客戶導入情況而定。</q></li><li id="fn5"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電針對不同資料中心需求提出三種 800 VDC 供電方案，包括配置於運算機櫃旁的 Sidecar、針對運算叢集的集中式供電，以及透過 SST 或變壓整流單元（TRU），將中壓交流電直接轉換為 800 VDC 的建築級供電架構。</q></li><li id="fn6"><b>technews-800vdc-ir-2026</b> p.0：<q>隨相關技術持續演進，台達電也朝 2028 年支援原生直流供電架構的方向布局。</q></li><li id="fn7"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電今年 10 月於開放運算計畫（OCP）全球高峰會展示 660 kW Power Rack</q></li><li id="fn8"><b>technews-800vdc-ir-2026</b> p.0：<q>台達電也推進液冷電源供應器，並展示散熱能力達 2.5 MW 的液冷 CDU</q></li><li id="fn9"><b>technews-800vdc-ir-2026</b> p.0：<q>第三季合併營收約 574.46 億元，季增 9%、年增約 28%，創下近年單季新高。</q></li><li id="fn10"><b>technews-800vdc-ir-2026</b> p.0：<q>新一代 8.5 kW 電源供應器（PSU）與電池備援單元（BBU）已進入量產，BBU 約占雲端產品營收 20%～25%，110 kW Power Shelf 也已順利出貨。</q></li><li id="fn11"><b>technews-800vdc-ir-2026</b> p.0：<q>光寶科總經理邱森彬先前表示，今年 AI 相關營收占比有望突破 30%。</q></li><li id="fn12"><b>technews-800vdc-ir-2026</b> p.0：<q>在 800 VDC 產品進度方面，邱森彬表示，相關產品已於今年 8 月展開送樣驗證，預計 11 月進入少量出貨階段，並於 2027 年第一季後逐步放量。</q></li><li id="fn13"><b>technews-800vdc-ir-2026</b> p.0：<q>光寶科展示 MW 級 Power Rack，整合 6 組 220 kW Power Shelf，總裝置容量達 1.32 MW，採 5+1 備援設計，並搭配 180 kW BBU、電容緩衝單元（CBU）及直流配電設備（DC PDU）</q></li></ol></main></div></body></html>

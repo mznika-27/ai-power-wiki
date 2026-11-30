@@ -51,4 +51,26 @@ ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:va
 <li>我的回饋：「用字遣詞請去 AI 話」</li>
 <li>改法：重寫 4 頁正文，改成研究報告的寫法（直接寫判斷、惟／亦接續、研究判斷用「我們認為」），拿掉粗體標語和「不是…而是」「不只是」這類句型</li>
 <li>lint 第 6 項加上 AI 腔句型檢查；拿改寫前的舊版頁面測試，抓到 7 個：粗體標語、「不只是台數」、「換句話說」等；「…是主角，不是配角」這種先肯定再否定的句型沒抓到，之後靠人工看</li>
+</ul>
+<h2>2026-11-30 批次 ingest：其餘 14 份（Q5 的折衷：第一篇確認格式後批次進）</h2>
+<ul>
+<li>流程：3 個 agent 平行讀 raw 寫證據筆記（staging/，每條附頁碼與原句）→ 暫停問我 5 個口徑矛盾（決定記在 interview.md）→ 3 個 agent 依主題分工寫頁 → lint</li>
+<li>ingest: delta-3q25-ir</li>
+<li>ingest: delta-gtc-2026-pr</li>
+<li>ingest: delta-ocp-orv3-psu-shelf</li>
+<li>ingest: delta-ocp-sst</li>
+<li>ingest: epri-powering-intelligence-2026</li>
+<li>ingest: iea-key-questions-2026</li>
+<li>ingest: lbnl-queued-up-2026</li>
+<li>ingest: liteon-gtc-2026-pr</li>
+<li>ingest: nvidia-800vdc-wp</li>
+<li>ingest: nvidia-dgx-gb200-hw</li>
+<li>ingest: technews-800vdc-ir-2026</li>
+<li>ingest: tvbs-avc-2026</li>
+<li>ingest: vertiv-colo-ai-wp</li>
+<li>新增主題頁：rack-power-density、rack-power-delivery、hvdc-800v、solid-state-transformer、liquid-cooling、taiwan-supply-chain；改寫 dc-electricity-demand、grid-bottleneck</li>
+<li>新增數字頁：us-dc-electricity、interconnection-queue、rack-power；爭議頁：2030-demand-outlook；公司頁：delta、liteon、avc、auras</li>
+<li>來源更正：兩份原以為是 OCP 官方規格的檔案，其實是台達電在 OCP 的簡報，改名 delta-ocp-*</li>
+<li>台達電 3Q25 法說簡報只有財務數字、沒有資料中心產品描述，撐不起台灣供應鏈段 → 加抓台達電、光寶新聞稿、科技新報、TVBS 共 4 份公開資料</li>
+<li>lint 誤判：agent 回報「30 1200」被併成一個數字、型號 GB200 被抽出數字；我試改數字正規化反而讓 11 處原本正確的引用失敗，改回原規則，改由寫頁時換用不會誤判的原句</li>
 </ul></main></div></body></html>

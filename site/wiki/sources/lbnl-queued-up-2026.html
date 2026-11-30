@@ -1,0 +1,59 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>LBNL《Queued Up: 2026 Edition》｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html">EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html" class=on>LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>LBNL《Queued Up: 2026 Edition》</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf">https://eta-publications.lbl.gov/sites/default/files/2026-06/queued_up_2026_edition.pdf</a></p>
+<p>勞倫斯柏克萊國家實驗室整理的美國發電與儲能併網排隊統計，資料截至 2025 年底<sup class="fn"><a href="#fn1" title="lbnl-queued-up-2026 p.2：The 2026 edition of Queued Up summarizes interconnection queue data through the end of 2025.">1</a></sup>。只算要接上輸電網的電源與儲能，大型負載（資料中心）的排隊不在範圍內<sup class="fn"><a href="#fn2" title="lbnl-queued-up-2026 p.2：there are separate queues for large loads and those are not included in this report.">2</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>排隊量遠大於現有電廠。排隊中容量 2,061 GW，大於美國現有電廠總裝機 1,374 GW<sup class="fn"><a href="#fn3" title="lbnl-queued-up-2026 p.18：Active capacity in queues (2,061 GW) is significantly larger than total installed capacity of U.S. power plant fleet (1,374 GW); greater than peak load and installed capacity in most regions">3</a></sup>。</li>
+<li>新電源接上電網愈來愈慢。2025 年商轉專案從申請到 COD 的中位數 61 個月，2015 年為 36 個月、2008 年為 22 個月<sup class="fn"><a href="#fn4" title="lbnl-queued-up-2026 p.4：The median project built in 2025 took 61 months from the interconnection request to commercial operations 1, compared to 36 months in 2015 and 22 months in 2008">4</a></sup>。</li>
+<li>排隊消化速度極低。2024 年排隊中的 2,290 GW 只有 53 GW 在 2025 年商轉，年 throughput 僅 2%<sup class="fn"><a href="#fn5" title="lbnl-queued-up-2026 p.12：Of the 2,290 GW of active capacity in the 2024 interconnection queue, only 53 GW reached operational status in 2025, yielding an annual throughput rate of just 2%.">5</a></sup>。</li>
+<li>多數申請最後撤案。2000–2020 年申請的專案約 19% 商轉，以容量計只有 13%<sup class="fn"><a href="#fn6" title="lbnl-queued-up-2026 p.4：About 19% of projects (13% of capacity) requesting interconnection from 2000-2020 reached commercial operations by the end of 2025">6</a></sup>。</li>
+<li>排隊組成轉向天然氣。天然氣排隊容量 253 GW、年增 86%，solar、storage、wind 皆減少<sup class="fn"><a href="#fn7" title="lbnl-queued-up-2026 p.16：Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025">7</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>美國口徑，只含要接上輸電網的發電與儲能，大型負載另有排隊、不在本報告內<sup class="fn"><a href="#fn2" title="lbnl-queued-up-2026 p.2：there are separate queues for large loads and those are not included in this report.">2</a></sup>。</li>
+<li>排隊容量是 nameplate，大部分不會蓋成<sup class="fn"><a href="#fn8" title="lbnl-queued-up-2026 p.18：It is highly unlikely that all of this capacity will be built">8</a></sup>。</li>
+<li>時間類指標樣本有缺口，商轉專案只有 73% 有有效的商轉日期<sup class="fn"><a href="#fn9" title="lbnl-queued-up-2026 p.4：Valid in-service date was only available for 73% of all operational projects.">9</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>排隊 GW 屬供給端，不能跟資料中心的 nominal capacity 或 peak load 相減算缺口。</li>
+<li>完成率有依件數、依容量兩種算法，引用時寫明。</li>
+<li>已簽或草簽 IA 的容量前後頁數字不同，依決定採較小的數字，另一個列在 <a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a> 口徑說明。</li>
+<li>天然氣 IA 到 COD 變快的結論樣本很小。</li>
+<li>資料多早於 FERC Order 改革實施，改革效果尚未反映。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>電網瓶頸的量化證據：新電源要排多久、多少蓋得成；用來說明資料中心等電的上游原因。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a></li>
+<li><a href="../topics/grid-bottleneck.html">電網瓶頸</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>lbnl-queued-up-2026</b> p.2：<q>The 2026 edition of Queued Up summarizes interconnection queue data through the end of 2025.</q></li><li id="fn2"><b>lbnl-queued-up-2026</b> p.2：<q>there are separate queues for large loads and those are not included in this report.</q></li><li id="fn3"><b>lbnl-queued-up-2026</b> p.18：<q>Active capacity in queues (2,061 GW) is significantly larger than total installed capacity of U.S. power plant fleet (1,374 GW); greater than peak load and installed capacity in most regions</q></li><li id="fn4"><b>lbnl-queued-up-2026</b> p.4：<q>The median project built in 2025 took 61 months from the interconnection request to commercial operations 1, compared to 36 months in 2015 and 22 months in 2008</q></li><li id="fn5"><b>lbnl-queued-up-2026</b> p.12：<q>Of the 2,290 GW of active capacity in the 2024 interconnection queue, only 53 GW reached operational status in 2025, yielding an annual throughput rate of just 2%.</q></li><li id="fn6"><b>lbnl-queued-up-2026</b> p.4：<q>About 19% of projects (13% of capacity) requesting interconnection from 2000-2020 reached commercial operations by the end of 2025</q></li><li id="fn7"><b>lbnl-queued-up-2026</b> p.16：<q>Active gas (253 GW) capacity in queues increased by 86% year-over-year, whereas solar (773 GW, -19%), storage (749 GW, -16%), and wind (220 GW, -19%) all decreased in 2025</q></li><li id="fn8"><b>lbnl-queued-up-2026</b> p.18：<q>It is highly unlikely that all of this capacity will be built</q></li><li id="fn9"><b>lbnl-queued-up-2026</b> p.4：<q>Valid in-service date was only available for 73% of all operational projects.</q></li></ol></main></div></body></html>

@@ -1,0 +1,60 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>EPRI《Powering Intelligence 2026》｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><a href="../topics/hvdc-800v.html">800V 高壓直流（HVDC）</a><a href="../topics/liquid-cooling.html">液冷與 CDU</a><a href="../topics/rack-power-delivery.html">現行機櫃供電（48–54V）</a><a href="../topics/rack-power-density.html">單櫃功率密度</a><a href="../topics/solid-state-transformer.html">固態變壓器（SST）</a><a href="../topics/taiwan-supply-chain.html">台灣電源與散熱供應鏈</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><a href="../metrics/interconnection-queue.html">美國併網排隊（發電與儲能）</a><a href="../metrics/rack-power.html">單櫃功率</a><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a><h4>公司</h4><a href="../companies/auras.html">雙鴻（3324）</a><a href="../companies/avc.html">奇鋐（3017）</a><a href="../companies/delta.html">台達電（2308）</a><a href="../companies/liteon.html">光寶科（2301）</a><h4>爭議</h4><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a><h4>來源</h4><a href="../sources/delta-3q25-ir.html">台達電 3Q25 法說會簡報</a><a href="../sources/delta-gtc-2026-pr.html">台達電 GTC 2026 新聞稿（800 VDC 電源、液冷與微電網）</a><a href="../sources/delta-ocp-orv3-psu-shelf.html">台達電 OCP 簡報《Considerations of Next Generation ORV3 PSU and Power Shelves》</a><a href="../sources/delta-ocp-sst.html">台達電 OCP 簡報《Solid-State-Transformers for AI/ML Datacenter Power Infrastructure》</a><a href="../sources/epri-powering-intelligence-2026.html" class=on>EPRI《Powering Intelligence 2026》</a><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a><a href="../sources/iea-key-questions-2026.html">IEA《Key questions on energy and AI》</a><a href="../sources/lbnl-queued-up-2026.html">LBNL《Queued Up: 2026 Edition》</a><a href="../sources/liteon-gtc-2026-pr.html">光寶科 GTC 2026 新聞稿（800 VDC 與 Vera Rubin 平台方案）</a><a href="../sources/nvidia-800vdc-wp.html">NVIDIA《800 VDC Architecture: Industry Alignment & Execution》</a><a href="../sources/nvidia-dgx-gb200-hw.html">NVIDIA DGX GB Rack Scale Systems User Guide：Hardware</a><a href="../sources/technews-800vdc-ir-2026.html">科技新報：台達電、光寶科第三季法說前瞻（800 VDC 進度）</a><a href="../sources/tvbs-avc-2026.html">TVBS World Taiwan：奇鋐、雙鴻領漲台灣 AI 散熱族群</a><a href="../sources/vertiv-colo-ai-wp.html">Vertiv《Transforming colocation facilities to meet demand for AI compute》</a></nav><main><span class="type">來源</span><h1>EPRI《Powering Intelligence 2026》</h1><p class="meta">更新：2026-11-30・原始資料：<a href="https://esca.epri.com/products/3002034696/">https://esca.epri.com/products/3002034696/</a></p>
+<p>美國電力研究院的資料中心用電情境更新，美國與州別口徑，以公開宣布的專案 pipeline 由下而上推估，含加密貨幣挖礦<sup class="fn"><a href="#fn1" title="epri-powering-intelligence-2026 p.4：Estimates include small- and large-scale data centers as well as cryptocurrency mining.">1</a></sup>。</p>
+<h2>這份在講什麼</h2>
+<ul>
+<li>美國用電已翻倍。2024 年美國資料中心用電估計 177–192 TWh，約為 2021 年的兩倍<sup class="fn"><a href="#fn2" title="epri-powering-intelligence-2026 p.15：We estimate that total electricity use from data centers in the U.S. in 2024 was in the range of 177 to 192 TWh, or approximately twice the level of annual electricity use in 2021.">2</a></sup>。</li>
+<li>2030 年情境大幅上修。Low／Medium／High 三情境為 383／596／793 TWh，比 EPRI 2024 年版高約 60%<sup class="fn"><a href="#fn3" title="epri-powering-intelligence-2026 p.17：Projected U.S. total data center energy use, shown in Figure 5, ranges from 383 TWh (Low) to 596 TWh (Medium) to 793 TWh (High) per year by 2030, an increase of between 2x and 4x from 2024. This range is approximately 60% higher than the scenarios EPRI published in 2024.">3</a></sup>；占美國用電從目前 4–5% 升到 9–17%<sup class="fn"><a href="#fn4" title="epri-powering-intelligence-2026 p.3：EPRI projects data centers to consume 9% to 17% of U.S. electricity by 2030, up from 4% to 5% today.">4</a></sup>。</li>
+<li>容量與尖峰負載分開估。2030 年 nominal IT capacity 為 56／96／132 GW<sup class="fn"><a href="#fn5" title="epri-powering-intelligence-2026 p.12：Under the three future scenarios, total U.S. nominal IT capacity in 2030 reaches 56 GW (Low), 96 GW (Medium), and 132 GW (High) .">5</a></sup>，peak load 為 45／71／94 GW，低於 nominal capacity<sup class="fn"><a href="#fn6" title="epri-powering-intelligence-2026 p.6：The aggregate peak load for operating U.S. data centers is estimated to be 21─22 GW in 2024, with projected growth by 2030 to between 45 GW (Low), 71 GW (Medium), and 94 GW (High), lower than the corresponding nominal IT capacity estimates.">6</a></sup>。</li>
+<li>負載集中在少數州。Virginia 是目前唯一資料中心占比超過 20% 的州，2030 年可能升到 39–57%<sup class="fn"><a href="#fn7" title="epri-powering-intelligence-2026 p.3：Today, Virginia is the only state where data centers consume over 20% of electricity; this share could increase to 39% to 57% by 2030.">7</a></sup>。</li>
+<li>電網建置跟不上負載。新資料中心規模 100–1,000 MW，相當於 80,000–800,000 戶住宅；電網要好多年才建得好，資料中心幾年內就能蓋好接上<sup class="fn"><a href="#fn8" title="epri-powering-intelligence-2026 p.26：A typical new data center of 100 to 1,000 megawatts represents a load equal to that of a new neighborhood of 80,000 to 800,000 average homes. While neighborhoods and the grid require many years to plan and build, data centers can be developed and connected in a few years.">8</a></sup>。</li>
+</ul>
+<h2>可信度與口徑</h2>
+<ul>
+<li>美國口徑，含小型與大型資料中心及加密貨幣挖礦<sup class="fn"><a href="#fn1" title="epri-powering-intelligence-2026 p.4：Estimates include small- and large-scale data centers as well as cryptocurrency mining.">1</a></sup>。</li>
+<li>公開宣布的 nominal MW 只能當 pipeline 指標，不能直接當近期尖峰預測<sup class="fn"><a href="#fn9" title="epri-powering-intelligence-2026 p.6：announced nominal MW for data center projects should be treated as a pipeline indicator rather than a near-term peak forecast">9</a></sup>。</li>
+</ul>
+<h2>使用注意</h2>
+<ul>
+<li>同份報告的 GW 有三種：nominal IT capacity（只算 IT 負載）、nameplate（乘上 PUE，對應向電力公司申請的容量）、peak load（再扣 ramp 與利用率），不能互換；跟併網排隊的發電端 GW 更不能比。</li>
+<li>peak load 是各州尖峰相加，且是需量反應之前的值。</li>
+<li>新廠 ramp、利用率是用少數設施資料校準的模型假設，非全美實測。</li>
+<li>Virginia 占比前後寫法不一，依決定採較保守的寫法，另一個寫法列在 <a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a> 口徑說明。</li>
+<li>AI workload 占資料中心用電的比例是引用其他機構，非本份自估。</li>
+</ul>
+<h2>對研究的用處</h2>
+<ul>
+<li>美國資料中心用電、容量、尖峰負載的最新情境值；州別集中度可用來說明局部電網壓力。</li>
+</ul>
+<h2>被哪些頁引用</h2>
+<ul>
+<li><a href="../metrics/us-dc-electricity.html">美國資料中心用電量</a></li>
+<li><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a></li>
+<li><a href="../topics/grid-bottleneck.html">電網瓶頸</a></li>
+<li><a href="../disputes/2030-demand-outlook.html">2030 年資料中心用電展望：IEA 全球維持 vs EPRI 美國上修</a></li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>epri-powering-intelligence-2026</b> p.4：<q>Estimates include small- and large-scale data centers as well as cryptocurrency mining.</q></li><li id="fn2"><b>epri-powering-intelligence-2026</b> p.15：<q>We estimate that total electricity use from data centers in the U.S. in 2024 was in the range of 177 to 192 TWh, or approximately twice the level of annual electricity use in 2021.</q></li><li id="fn3"><b>epri-powering-intelligence-2026</b> p.17：<q>Projected U.S. total data center energy use, shown in Figure 5, ranges from 383 TWh (Low) to 596 TWh (Medium) to 793 TWh (High) per year by 2030, an increase of between 2x and 4x from 2024. This range is approximately 60% higher than the scenarios EPRI published in 2024.</q></li><li id="fn4"><b>epri-powering-intelligence-2026</b> p.3：<q>EPRI projects data centers to consume 9% to 17% of U.S. electricity by 2030, up from 4% to 5% today.</q></li><li id="fn5"><b>epri-powering-intelligence-2026</b> p.12：<q>Under the three future scenarios, total U.S. nominal IT capacity in 2030 reaches 56 GW (Low), 96 GW (Medium), and 132 GW (High) .</q></li><li id="fn6"><b>epri-powering-intelligence-2026</b> p.6：<q>The aggregate peak load for operating U.S. data centers is estimated to be 21─22 GW in 2024, with projected growth by 2030 to between 45 GW (Low), 71 GW (Medium), and 94 GW (High), lower than the corresponding nominal IT capacity estimates.</q></li><li id="fn7"><b>epri-powering-intelligence-2026</b> p.3：<q>Today, Virginia is the only state where data centers consume over 20% of electricity; this share could increase to 39% to 57% by 2030.</q></li><li id="fn8"><b>epri-powering-intelligence-2026</b> p.26：<q>A typical new data center of 100 to 1,000 megawatts represents a load equal to that of a new neighborhood of 80,000 to 800,000 average homes. While neighborhoods and the grid require many years to plan and build, data centers can be developed and connected in a few years.</q></li><li id="fn9"><b>epri-powering-intelligence-2026</b> p.6：<q>announced nominal MW for data center projects should be treated as a pipeline indicator rather than a near-term peak forecast</q></li></ol></main></div></body></html>
