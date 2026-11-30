@@ -1,0 +1,54 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>ingest 紀錄｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="index.html">目錄</a><a href="lint-report.html">lint 報告</a><a href="log.html">ingest 紀錄</a></nav><main><h1>紀錄</h1>
+<h2>2026-11-27 ingest: iea-energy-ai-2025（第一篇，單獨進）</h2>
+<ul>
+<li>新增：sources/iea-energy-ai-2025、metrics/global-dc-electricity、topics/dc-electricity-demand、topics/grid-bottleneck</li>
+<li>讀的頁：p14–15（Executive Summary）、p63–64（Global results）</li>
+<li>lint 第一次跑：1 個問題（第 1 項）。來源頁「可信度與口徑」寫了版本年份卻沒附引用，改寫成不含數字的說法後重跑</li>
+</ul>
+<h2>2026-11-27 lint 規則修正</h2>
+<ul>
+<li>故意在研究判斷放「大約要五年」測試，lint 沒抓到：第 5 項只認阿拉伯數字</li>
+<li>改 tools/lint.py：加中文數字＋單位（五年、兩倍、三成）的比對</li>
+<li>改完重跑，抓到我自己在 topics/grid-bottleneck 研究判斷寫的「一到兩年」，改成不含數字的說法</li>
+</ul>
+<h2>2026-11-27 格式改版：出處改成註腳，內容改成論點式（我的回饋）</h2>
+<ul>
+<li>我的回饋：「每一句後面括號來源很不好」「每一句都沒什麼內涵」</li>
+<li>改法：正文只留 [^n] 註腳，原句集中到每頁最後的「出處」；重點改成「粗體論點＋因果＋數字」，不再一句一數字</li>
+<li>lint 跟著改：改讀註腳格式；新增「句子裡的數字要在它引用的原句裡找得到」</li>
+<li>新檢查第一次跑就抓到 3 個真的錯：945、100 GW／225 GW／1.8 倍、8 顆加速器這幾個數字寫進句子，卻引用了不含這些數字的原句 → 補註腳</li>
+<li>另一個誤判：PDF 行尾「AI-」斷行，正規化把連字號吃掉導致原句對不上 → 比對時一律忽略連字號</li>
+<li>注意：上一個 commit 在 lint 還有 1 個問題時就送出了，違反「全過才 commit」。這次補上 lint 修正並重跑全過</li>
+</ul>
+<h2>2026-11-27 用字去 AI 腔（我的回饋）</h2>
+<ul>
+<li>我的回饋：「用字遣詞請去 AI 話」</li>
+<li>改法：重寫 4 頁正文，改成研究報告的寫法（直接寫判斷、惟／亦接續、研究判斷用「我們認為」），拿掉粗體標語和「不是…而是」「不只是」這類句型</li>
+<li>lint 第 6 項加上 AI 腔句型檢查；拿改寫前的舊版頁面測試，抓到 7 個：粗體標語、「不只是台數」、「換句話說」等；「…是主角，不是配角」這種先肯定再否定的句型沒抓到，之後靠人工看</li>
+</ul></main></div></body></html>

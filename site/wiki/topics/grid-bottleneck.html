@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>電網瓶頸｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html" class=on>電網瓶頸</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html">全球資料中心用電量</a><h4>來源</h4><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a></nav><main><span class="type">主題</span><h1>電網瓶頸</h1><p class="meta">更新：2026-11-27</p>
+<blockquote>
+<p>缺電主要卡在時間：資料中心蓋得快，輸電線、變壓器、電廠蓋得慢，新案又集中在已經很擠的電網區域。</p>
+</blockquote>
+<h2>重點</h2>
+<ul>
+<li>卡在併網時點。資料中心和發電專案都要排隊併網，流程冗長<sup class="fn"><a href="#fn1" title="iea-energy-ai-2025 p.15：Grid connection queues for both supply and consumption projects, including data centres, are long and complex.">1</a></sup>。IEA 估計電網風險不解決，約 20% 規劃中的資料中心專案可能延遲<sup class="fn"><a href="#fn2" title="iea-energy-ai-2025 p.15：we estimate that unless these risks are addressed, around 20% of planned data centre projects could be at risk of delays.">2</a></sup>。</li>
+<li>供給端建得慢。先進經濟體新建輸電線要四到八年，變壓器、電纜交期三年內倍增<sup class="fn"><a href="#fn3" title="iea-energy-ai-2025 p.15：Building new transmission lines can take four to eight years in advanced economies and wait times for critical grid components such as transformers and cables have doubled in the p ast three years .">3</a></sup>。燃氣電廠的渦輪機交期也拉長到好幾年，部分機組可能 2030 年以後才併網<sup class="fn"><a href="#fn4" title="iea-energy-ai-2025 p.15：Turbine deliveries for new gas -fired power plants now face lead times of several years , potentially delaying their commissioning beyond 2030.">4</a></sup>。</li>
+<li>新案往既有聚落擠。美國開發中的資料中心有 50% 位於既有大型聚落<sup class="fn"><a href="#fn5" title="iea-energy-ai-2025 p.15：We find that 50% of data centres under development in the United States are in pre-existing large clusters, potentially raising risks of local bottlenecks.">5</a></sup>，局部電網壓力高於全國平均，詳 <a href="../topics/dc-electricity-demand.html">資料中心用電需求</a>。</li>
+<li>彈性調度能緩解，但用得少。選址在電網寬裕的地方、彈性調度 server 和自備發電、儲能都有幫助，目前採用有限<sup class="fn"><a href="#fn6" title="iea-energy-ai-2025 p.15：Key options to mitigate these risks include locating new data centres in areas of high power and grid availability, and operating either data centre servers or their onsite power generation and storage assets more flexibly. These strategies are still underexplored.">6</a></sup>。AI 資料中心的資本密集度是鋁冶煉廠的 10 倍<sup class="fn"><a href="#fn7" title="iea-energy-ai-2025 p.15：An AI- focused data centre is 10 times more capital -intensive than an aluminium smelter">7</a></sup>，降載的代價很高。</li>
+</ul>
+<div class="judge"><h2>研究判斷</h2>
+<ul>
+<li>我們認為短期缺電主因為資料中心與電網、電廠的建置時間落差，高效率電源、液冷等能節省電網容量的設備需求可望受惠。</li>
+<li>變壓器、開關設備交期拉長，電力設備端訂單能見度可望長於 AI server；自備發電與儲能等方案導入時點亦可能提前。</li>
+</ul></div><h2>出處</h2><ol class="fns"><li id="fn1"><b>iea-energy-ai-2025</b> p.15：<q>Grid connection queues for both supply and consumption projects, including data centres, are long and complex.</q></li><li id="fn2"><b>iea-energy-ai-2025</b> p.15：<q>we estimate that unless these risks are addressed, around 20% of planned data centre projects could be at risk of delays.</q></li><li id="fn3"><b>iea-energy-ai-2025</b> p.15：<q>Building new transmission lines can take four to eight years in advanced economies and wait times for critical grid components such as transformers and cables have doubled in the p ast three years .</q></li><li id="fn4"><b>iea-energy-ai-2025</b> p.15：<q>Turbine deliveries for new gas -fired power plants now face lead times of several years , potentially delaying their commissioning beyond 2030.</q></li><li id="fn5"><b>iea-energy-ai-2025</b> p.15：<q>We find that 50% of data centres under development in the United States are in pre-existing large clusters, potentially raising risks of local bottlenecks.</q></li><li id="fn6"><b>iea-energy-ai-2025</b> p.15：<q>Key options to mitigate these risks include locating new data centres in areas of high power and grid availability, and operating either data centre servers or their onsite power generation and storage assets more flexibly. These strategies are still underexplored.</q></li><li id="fn7"><b>iea-energy-ai-2025</b> p.15：<q>An AI- focused data centre is 10 times more capital -intensive than an aluminium smelter</q></li></ol></main></div></body></html>

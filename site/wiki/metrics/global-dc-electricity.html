@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>全球資料中心用電量｜AI 資料中心電力 Wiki</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1c2430;--soft:#5b6575;--line:#e5e8ee;--bg:#fbfbfa;--accent:#1f5fbf;--warm:#b4541a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);
+font-family:'Noto Sans TC',system-ui,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{border-bottom:1px solid var(--line);background:#fff;padding:14px 24px;display:flex;gap:18px;align-items:baseline}
+.top b{font-size:18px;letter-spacing:.5px}.top span{color:var(--soft);font-size:13px}.top a.r{margin-left:auto;font-size:14px}
+.wrap{display:grid;grid-template-columns:240px 1fr;max-width:1120px;margin:0 auto;gap:36px;padding:28px 24px 80px}
+nav{font-size:14px;position:sticky;top:20px;align-self:start}nav h4{margin:18px 0 4px;color:var(--soft);font-size:12px;letter-spacing:1px}
+nav a{display:block;color:var(--ink);padding:3px 0}nav a.on{color:var(--accent);font-weight:700}
+main{min-width:0;background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 40px}
+main h1{font-size:30px;margin:0 0 6px;font-weight:900}.type{display:inline-block;font-size:12px;color:#fff;background:var(--accent);
+border-radius:999px;padding:0 10px;margin-bottom:6px}main h2{font-size:19px;margin:28px 0 8px;padding-top:10px;border-top:1px solid var(--line)}
+blockquote{margin:14px 0 18px;padding:12px 18px;background:#f3f6fb;border-left:4px solid var(--accent);border-radius:8px;font-weight:500}
+blockquote p{margin:0}li{margin:6px 0}table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}th{color:var(--soft);font-weight:500;font-size:13px}
+sup.fn a{font-size:11px;padding:0 3px;border-radius:4px;background:#eef3fb;margin-left:1px}
+.judge{background:#fff8f1;border:1px solid #f3dcc6;border-radius:10px;padding:4px 18px}.judge h2{border:0;color:var(--warm);margin-top:8px}
+ol.fns{font-size:13px;color:var(--soft)}ol.fns q{color:var(--ink)}.meta{color:var(--soft);font-size:13px}
+@media(max-width:760px){.wrap{grid-template-columns:1fr}nav{position:static}main{padding:22px 18px}}
+</style></head><body>
+<div class="top"><b>AI 資料中心電力 Wiki</b><span>研究資料庫・每個事實附原句出處</span>
+<a class="r" href="../../index.html">← 回首頁</a></div>
+<div class="wrap"><nav><a href="../index.html">目錄</a><a href="../lint-report.html">lint 報告</a><a href="../log.html">ingest 紀錄</a><h4>主題</h4><a href="../topics/dc-electricity-demand.html">資料中心用電需求</a><a href="../topics/grid-bottleneck.html">電網瓶頸</a><h4>數字</h4><a href="../metrics/global-dc-electricity.html" class=on>全球資料中心用電量</a><h4>來源</h4><a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a></nav><main><span class="type">數字</span><h1>全球資料中心用電量</h1><p class="meta">更新：2026-11-27</p>
+<h2>最新值</h2>
+<ul>
+<li>415 TWh：2024 年實際值，全球口徑，占全球用電約 1.5%<sup class="fn"><a href="#fn1" title="iea-energy-ai-2025 p.14：Data centres accounted for around 1.5% of the world’s electricity consumption in 2024, or 415 terawatt-hours (TWh).">1</a></sup></li>
+</ul>
+<h2>時間序</h2>
+<table>
+<thead>
+<tr>
+<th>年份</th>
+<th>數值</th>
+<th>口徑</th>
+<th>出處</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2024</td>
+<td>415 TWh</td>
+<td>實際，全球</td>
+<td><sup class="fn"><a href="#fn1" title="iea-energy-ai-2025 p.14：Data centres accounted for around 1.5% of the world’s electricity consumption in 2024, or 415 terawatt-hours (TWh).">1</a></sup></td>
+</tr>
+<tr>
+<td>2030</td>
+<td>945 TWh</td>
+<td>IEA Base Case 預測</td>
+<td><sup class="fn"><a href="#fn2" title="iea-energy-ai-2025 p.14：Data centre electricity consumption is set to more than double to around 945 TWh by 2030.">2</a></sup></td>
+</tr>
+<tr>
+<td>2035</td>
+<td>1,200 TWh</td>
+<td>IEA Base Case 預測</td>
+<td><sup class="fn"><a href="#fn3" title="iea-energy-ai-2025 p.14：our Base Case sees global data centre electricity consumption rising to around 1 200 TWh by 2035.">3</a></sup></td>
+</tr>
+<tr>
+<td>2035</td>
+<td>700–1,700 TWh</td>
+<td>IEA 各情境區間</td>
+<td><sup class="fn"><a href="#fn4" title="iea-energy-ai-2025 p.15：By 2035, the range of data centre electricity demand across our cases spans from 700 to 1 700 TWh.">4</a></sup></td>
+</tr>
+</tbody>
+</table>
+<h2>口徑說明</h2>
+<ul>
+<li>全球、包含 enterprise、colocation、hyperscale 三種資料中心，見 <a href="../sources/iea-energy-ai-2025.html">IEA《Energy and AI》</a></li>
+<li>預測值的情境差距很大，引用時要寫清楚是哪個情境</li>
+</ul><h2>出處</h2><ol class="fns"><li id="fn1"><b>iea-energy-ai-2025</b> p.14：<q>Data centres accounted for around 1.5% of the world’s electricity consumption in 2024, or 415 terawatt-hours (TWh).</q></li><li id="fn2"><b>iea-energy-ai-2025</b> p.14：<q>Data centre electricity consumption is set to more than double to around 945 TWh by 2030.</q></li><li id="fn3"><b>iea-energy-ai-2025</b> p.14：<q>our Base Case sees global data centre electricity consumption rising to around 1 200 TWh by 2035.</q></li><li id="fn4"><b>iea-energy-ai-2025</b> p.15：<q>By 2035, the range of data centre electricity demand across our cases spans from 700 to 1 700 TWh.</q></li></ol></main></div></body></html>
