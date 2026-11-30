@@ -1,12 +1,11 @@
 ---
 slide: 13
-title: 台灣供應鏈：電源與散熱兩端都有公開產品
+title: 台灣供應鏈（一）：電源廠從 PSU 做到 power rack
 layout: cards
 kicker: 6｜台灣供應鏈
 ---
-- 台達電｜800 VDC 660kW Power Rack；高壓直流產品預期 2027 年擴大出貨，視客戶導入 {C241}{C267}
-- 光寶科｜110 kW Power Shelf 已出貨；800 VDC 預計 2027 年第一季後逐步放量 {C240}{C289}
-- 奇鋐｜媒體稱散熱族群龍頭；董事長稱下半年動能來自 Vera Rubin 與 ASIC server {C297}{C258}
-- 雙鴻｜水冷板、manifold、CDU；CDU 2027 年目標 2,000 台 {C250}{C249}
-
-- CDU 規格往 MW 級走：台達電 3,000kW、光寶科 2.1 MW {C230}{C231}
+- 機櫃電源由 shelf 走向獨立的 power rack {C224}
+- 台達電｜800 VDC In-Row 660kW Power Rack，每個 shelf 內建 80kW BBU；±400 V／800 V 高壓直流產品預期 2027 年擴大出貨，視客戶導入 {C241}{C229}{C267}
+- 光寶科｜8.5 kW PSU 與 BBU 已量產，110 kW Power Shelf 已出貨；BBU 約占雲端產品營收 20%～25% {C240}{C228}
+- 台達電 SST｜13.8 kV 輸入、系統輸出 1200 kW 的原型；另提 Sidecar、叢集集中式、SST 或 TRU 三種方案 {C243}{C242}
+- 光寶科 MW 級｜6 組 220 kW Power Shelf 組成 1.32 MW Power Rack，5+1 備援 {C244}

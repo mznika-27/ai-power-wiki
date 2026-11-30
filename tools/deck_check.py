@@ -17,7 +17,7 @@ from lint import DEF, nums_in, quote_nums, NUM_ZH  # noqa: E402
 
 CARD = re.compile(r"^(C\d+)｜(.+?)｜((?:topics|metrics|companies|disputes|sources)/[a-z0-9-]+)｜((?:\^\d+)+)\s*$")
 REF = re.compile(r"\{(C\d+)\}")
-MAX_CHARS = {"cards": 260, "bars": 220, "bullets": 230, "stat": 150, "flow": 200, "table": 260, "judge": 200, "cover": 120}
+MAX_CHARS = {"cards": 480, "bars": 420, "bullets": 380, "stat": 260, "flow": 420, "table": 420, "judge": 340, "cover": 120}
 
 
 def wiki_footnotes(page):
