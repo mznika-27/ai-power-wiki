@@ -10,4 +10,6 @@ kicker: 6｜台灣供應鏈
 - 台達電 SST｜13.8 kV 輸入、系統輸出 1200 kW 的原型；另提 Sidecar、叢集集中式、SST 或 TRU 三種方案 {C243}{C242}
 - 光寶科 MW 級｜6 組 220 kW Power Shelf 組成 1.32 MW Power Rack，5+1 備援 {C244}
 
-→ 我們認為台灣電源廠的角色由單顆 PSU 延伸到整座 power rack 與 BBU，單櫃 content 與系統整合的門檻同步提高。
+→ 原因｜機櫃空間不足加上電壓升級，電源由 shelf 走向獨立的 power rack 與 SST。
+→ 影響｜台灣電源廠的角色由單顆 PSU 延伸到整座 power rack 與 BBU，單櫃 content 與系統整合門檻同步提高。
+→ 追蹤｜高壓直流產品的客戶導入與出貨節奏、BBU 營收占比。

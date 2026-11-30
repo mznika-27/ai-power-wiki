@@ -15,4 +15,6 @@ kicker: 4｜機櫃供電
 - NVIDIA 為 Vera Rubin 開發 AC 轉 54 VDC 的 110 kW power shelf {C144}
 - 低壓需要大電流，損耗、發熱與線材變粗，最後限制機櫃功率密度 {C153}
 
-→ 我們認為低壓配電已接近極限，shelf 功率與電流規格一路放大，電源廠的單櫃 content 隨之提高。
+→ 原因｜低壓配電要靠大電流撐功率，損耗、發熱與線材都跟著放大。
+→ 影響｜shelf 功率與電流規格一路放大，連接方式改用 busbar，電源廠的單櫃 content 提高。
+→ 追蹤｜新平台 power shelf 的功率規格與每櫃 shelf 數量。

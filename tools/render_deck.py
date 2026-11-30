@@ -61,7 +61,7 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 .cover::after{content:'';position:absolute;right:72px;top:72px;width:160px;height:6px;background:var(--accent)}
 .bar{position:fixed;left:0;bottom:0;height:4px;background:var(--accent);transition:width .2s}
 .hint{position:fixed;right:16px;bottom:12px;font-size:12px;color:#98a2b3}
-.take{margin-top:14px;background:#fff6ee;border-left:5px solid var(--warm);border-radius:6px;padding:10px 16px;font-size:18px;line-height:1.6}.take b{color:var(--warm);margin-right:8px}
+.take{margin-top:14px;background:#fff6ee;border-left:5px solid var(--warm);border-radius:6px;padding:10px 16px;font-size:18px;line-height:1.6}.take{padding:8px 16px!important;font-size:15.5px!important;line-height:1.5!important}.take .th{font-weight:800;color:var(--warm);font-size:14px;margin-bottom:2px}.take .tr{display:flex;gap:10px;margin:2px 0}.take .tr b{flex:0 0 44px;color:var(--warm)}
 .body{font-size:20px!important}.body li{margin:0 0 7px}h2.t{font-size:34px!important;margin-bottom:14px}.card{padding:12px 18px!important;min-height:0!important}.card .big{font-size:30px!important;margin-bottom:4px}.card .txt{font-size:16.5px!important;line-height:1.5}.grid{gap:12px!important}.intro{font-size:19px!important;margin-bottom:12px!important}.hbar{margin:7px 0!important}.hbar .trk{height:30px!important}.hbar .val{font-size:17px!important;top:3px!important}.hbar .lab{font-size:17px!important;flex-basis:270px!important}.flow{margin:6px 0 12px!important}.flow div{font-size:17px!important;padding:10px 12px!important}.body table{font-size:18px!important}.body th,.body td{padding:7px 10px!important}
 .body{font-size:25px}
 h2.t{font-size:40px}
@@ -170,8 +170,12 @@ def render_body_with_take(layout, body):
     takes = [l[2:].strip() for l in body.splitlines() if l.startswith("→ ")]
     rest = "\n".join(l for l in body.splitlines() if not l.startswith("→ "))
     out = render_body(layout, rest)
-    for tk in takes:
-        out += f'<div class="take"><b>研究判斷</b>{html.escape(tk)}</div>'
+    if takes:
+        rows = ""
+        for tk in takes:
+            lab, _, txt = tk.partition("｜")
+            rows += f'<div class="tr"><b>{html.escape(lab)}</b><span>{html.escape(txt)}</span></div>'
+        out += f'<div class="take"><div class="th">研究判斷</div>{rows}</div>'
     return out
 
 

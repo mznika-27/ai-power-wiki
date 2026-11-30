@@ -13,6 +13,7 @@ kicker: 2｜源頭
 - NVLink 走銅線、距離有限，GPU 只能集中在同一櫃；同一 NVLink domain 內 GPU 越多，每 token 成本與耗能越低 {C61}{C60}
 - DGX GB rack 每櫃 18 個 compute tray，每個 tray 含 2 顆 Grace CPU 與 4 顆 Blackwell GPU {C62}
 - colo 市場平均落後旗艦：Vertiv 預估 AI pod 平均密度由 40–100 kW 提高到 100–250 kW {C70}
-- 實際耗電與供電能力是兩種口徑，不能直接相比 {C63}{C64}
 
-→ 我們認為單櫃功率是整條供應鏈的源頭變數，每往上一級，供電電壓、儲能與散熱方式都要跟著換代。
+→ 原因｜NVLink 走銅線、距離有限，要擴大同一 domain 就只能把 GPU 塞進同一櫃。
+→ 影響｜單櫃功率是整條供應鏈的源頭變數，每往上一級，供電電壓、儲能與散熱都要換代。
+→ 追蹤｜新平台的 NVLink domain 大小與單櫃實際耗電，colo 市場平均密度的追趕速度。
