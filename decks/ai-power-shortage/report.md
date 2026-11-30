@@ -61,3 +61,10 @@ flowchart LR
 - `python tools/deck_check.py all decks/ai-power-shortage`：coverage、cards（306 張）、drafts（14 頁）、render（14 頁）全過
 - Wiki lint：31 頁、455/455 句原句比對通過、0 個問題
 - 截圖：`shots/slide-01.png` 到 `slide-14.png`
+
+## 改版（2026-11-30 晚上）
+看完成品覺得太陽春：14 頁幾乎都是條列、半頁空白。新增兩種版型重跑 4、6 關：
+- `cards`：大數字卡片（p2、4、7、9、11、12、13）
+- `bars`：長條圖（p5 單櫃功率、p6 併網時間）
+句子只重排成「標題｜說明」，引用的卡片不變；drafts、render 兩關都重跑通過。
+渲染時長條圖跑到頁面最底，原因是 `.bar` 跟底部進度條撞名。render 檢查只量內文框溢出，所以沒抓到，是我看截圖發現的。

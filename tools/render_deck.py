@@ -61,6 +61,24 @@ h2.t{font-size:36px;line-height:1.35;margin:0 0 22px;font-weight:900;letter-spac
 .cover::after{content:'';position:absolute;right:72px;top:72px;width:160px;height:6px;background:var(--accent)}
 .bar{position:fixed;left:0;bottom:0;height:4px;background:var(--accent);transition:width .2s}
 .hint{position:fixed;right:16px;bottom:12px;font-size:12px;color:#98a2b3}
+.body{font-size:25px}
+h2.t{font-size:40px}
+.intro{font-size:22px;color:var(--soft);margin:0 0 18px}
+.grid{display:grid;gap:22px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:1fr 1fr 1fr}
+.card{background:#f6f8fc;border-radius:14px;padding:22px 26px;min-height:150px;border-top:5px solid var(--accent)}
+.card .big{font-size:44px;font-weight:900;color:var(--accent);line-height:1.15;margin-bottom:8px}
+.card .txt{font-size:21px;line-height:1.55;color:var(--ink)}
+.card.warm{border-top-color:var(--warm)}.card.warm .big{color:var(--warm)}
+.bars{margin:6px 0 22px}.hbar{display:flex;align-items:center;gap:16px;margin:14px 0}
+.hbar .lab{flex:0 0 300px;font-size:20px;text-align:right;color:var(--ink)}
+.hbar .trk{flex:1;background:#eef1f6;border-radius:8px;height:40px;position:relative}
+.hbar .fill{height:100%;border-radius:8px;background:linear-gradient(90deg,#5b8def,#1d5fd1)}
+.hbar .val{position:absolute;left:12px;top:5px;font-size:21px;font-weight:800;color:#fff;white-space:nowrap}
+.hbar .val.out{color:var(--ink)}
+.cover{background:linear-gradient(135deg,#0f1f3d 0%,#173a7a 100%)!important}
+.cover h2.t{color:#fff;font-size:60px}.cover .body{color:#c9d6f2!important}.cover .no{color:#8fa3c9}
+.cover::after{background:#5b8def}
+
 """
 
 JS = """
@@ -90,9 +108,47 @@ def sources_line(content, cards):
     return "資料：" + "；".join(seen) if seen else ""
 
 
+ITEM = re.compile(r"^-\s*(.+?)｜(.+)$")
+
+
+def to_value(s):
+    m = re.search(r"(\d[\d,\.]*)\s*(MW|kW|TWh|GW|個月|%)?", s)
+    if not m:
+        return 0
+    v = float(m.group(1).replace(",", ""))
+    return v * 1000 if m.group(2) == "MW" else v
+
+
+def render_items(layout, clean):
+    items, rest = [], []
+    for line in clean.splitlines():
+        m = ITEM.match(line.strip())
+        (items.append(m.groups()) if m else rest.append(line))
+    head = markdown.markdown("\n".join(l for l in rest if l.strip() and not l.startswith("note:")))
+    if layout == "bars":
+        mx = max(to_value(v) for _, v in items) or 1
+        rows = ""
+        for lab, val in items:
+            w = max(6, to_value(val) / mx * 100)
+            cls = "val out" if w < 25 else "val"
+            rows += (f'<div class="hbar"><div class="lab">{html.escape(lab)}</div><div class="trk">'
+                     f'<div class="fill" style="width:{w:.0f}%"></div><div class="{cls}" style="left:{"calc(%d%% + 12px)" % w if w < 25 else "12px"}">{html.escape(val)}</div></div></div>')
+        return f'<div class="bars">{rows}</div>' + head
+    n = len(items)
+    g = "g2" if n in (2, 4) else "g3"
+    cards = "".join(f'<div class="card{" warm" if i % 2 else ""}"><div class="big">{html.escape(a)}</div><div class="txt">{html.escape(b)}</div></div>'
+                    for i, (a, b) in enumerate(items))
+    pre = [l for l in rest if l.strip()]
+    intro = f'<div class="intro">{html.escape(pre[0].lstrip("- "))}</div>' if pre else ""
+    tail = markdown.markdown("\n".join(pre[1:])) if len(pre) > 1 else ""
+    return intro + f'<div class="grid {g}">{cards}</div>' + (f'<div style="margin-top:16px">{tail}</div>' if tail else "")
+
+
 def render_body(layout, body):
     body = re.sub(r"^note:.*$", "", body, flags=re.M)
     clean = re.sub(r"[ 	]*\{C\d+\}", "", body).strip()  # 連同前面的空白一起拿掉，避免「Rack ；」
+    if layout in ("cards", "bars"):
+        return render_items(layout, clean)
     if layout == "stat":
         lines = clean.splitlines()
         big = lines[0].lstrip("# ").strip()
